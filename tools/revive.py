@@ -11,8 +11,8 @@ Usage:
     python tools/revive.py --apply --patch-code   # write high-confidence mirror to registry + code
 """
 import argparse
-import datetime
 import concurrent.futures as cf
+import datetime
 import json
 import pathlib
 import re
@@ -62,14 +62,14 @@ def probe(domain: str):
     return domain, None, "", ""
 
 
-def score(brand: str, title: str, body: str) -> int:
+def score(brand_token: str, title: str, body: str) -> int:
     low_title = title.lower()
     if any(bad in low_title or bad in body[:4000] for bad in BAD_WORDS):
         return 0
     points = 0
-    if brand in low_title:
+    if brand_token in low_title:
         points += 3
-    elif brand in body[:20000]:
+    elif brand_token in body[:20000]:
         points += 1
     if any(word in low_title for word in STREAM_WORDS):
         points += 2
@@ -79,30 +79,30 @@ def score(brand: str, title: str, body: str) -> int:
 
 
 def brand(domain: str) -> str:
-    return domain.split(".")[0].split("-")[0]
+    host = domain.lower().split(".")[0]
+    if host == "www" and "." in domain:
+        host = domain.lower().split(".")[1]
+    return host.split("-")[0]
 
 
 def candidates(domain: str) -> list[str]:
     base = brand(domain)
+    if not base or base in ("www",):
+        return []
     return [c for c in dict.fromkeys(base + tld for tld in TLDS) if c != domain]
 
 
 def patch_module(module: str, new_url: str) -> bool:
     """Rewrite `override var mainUrl = "..."` in the provider sources."""
     changed = False
+    pattern = re.compile(r'(override\s+(?:var|val)\s+mainUrl\s*=\s*)"[^"]*"')
     for source in (ROOT / "providers" / module).rglob("*Provider.kt"):
         text = source.read_text(encoding="utf-8")
-        updated = re.sub(
-            r'(override var mainUrl\s*=\s*)"[^"]*"',
-            lambda m: m.group(1) + f'"{new_url}"',
-            text,
-            count=1,
-        )
+        updated = pattern.sub(lambda m: m.group(1) + f'"{new_url}"', text, count=1)
         if updated != text:
             source.write_text(updated, encoding="utf-8")
             changed = True
     return changed
-
 
 
 def bump_version(module: str) -> int | None:
@@ -120,7 +120,7 @@ def bump_version(module: str) -> int | None:
     return new_version
 
 
-def release_note(entries: list[tuple[str, str, str]]) -> str | None:
+def release_note(entries: list[tuple[str, str, str, int | None]]) -> str | None:
     """Prepend a patch release heading with the applied domain updates."""
     path = ROOT / "CHANGELOG.md"
     if not path.exists() or not entries:
@@ -155,11 +155,18 @@ def main() -> int:
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
     providers = data["providers"]
 
-    targets = (
-        {args.domain: providers[args.domain]}
-        if args.domain and args.domain in providers
-        else {d: e for d, e in providers.items() if e.get("health") not in (None, "ok")}
-    )
+    if args.domain:
+        entry = providers.get(args.domain)
+        if not entry:
+            print(f"unknown domain: {args.domain}")
+            return 1
+        targets = {args.domain: entry}
+    else:
+        targets = {
+            d: e
+            for d, e in providers.items()
+            if e.get("health") not in (None, "ok") and not e.get("disabled")
+        }
     if not targets:
         print("nothing to revive")
         return 0
