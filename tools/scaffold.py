@@ -21,7 +21,7 @@ cloudstream {{
     status = 3
     tvTypes = listOf("TvSeries", "Movie")
     language = "{lang}"
-    iconUrl = "https://www.google.com/s2/favicons?domain={domain}&sz=%size%"
+    iconUrl = "https://www.google.com/s2/favicons?domain={domain}&sz=64"
 }}
 """
 
@@ -63,15 +63,15 @@ import com.lagradost.cloudstream3.utils.ExtractorLink
 class {name}Provider : MainAPI() {{
     override var mainUrl = "{url}"
     override var name = "{name}"
-    override var lang = "tr"
+    override var lang = "{lang}"
     override val supportedTypes = setOf(TvType.TvSeries, TvType.Movie)
 
-    override suspend fun search(query: String): List<SearchResponse> {
+    override suspend fun search(query: String): List<SearchResponse> {{
         // TODO(provider): parse search results
         return emptyList()
     }}
 
-    override suspend fun load(url: String): LoadResponse? {
+    override suspend fun load(url: String): LoadResponse? {{
         // TODO(provider): parse detail page and episodes
         return null
     }}
@@ -81,7 +81,7 @@ class {name}Provider : MainAPI() {{
         isCasting: Boolean,
         subtitleCallback: (SubtitleFile) -> Unit,
         callback: (ExtractorLink) -> Unit,
-    ): Boolean {
+    ): Boolean {{
         // TODO(provider): resolve player iframes to a stream
         return false
     }}
@@ -90,8 +90,11 @@ class {name}Provider : MainAPI() {{
 
 
 def slug_to_class(domain: str) -> str:
-    token = re.split(r"[.\-]", domain)[0]
-    return "".join(part.capitalize() for part in re.split(r"[^a-zA-Z0-9]+", token) if part) or "Provider"
+    token = re.split(r"[.\-]", domain)[0].lower()
+    if token == "www" and "." in domain:
+        token = re.split(r"[.\-]", domain)[1]
+    parts = [part for part in re.split(r"[^a-zA-Z0-9]+", token) if part]
+    return "".join(part.capitalize() for part in parts) or "Provider"
 
 
 def main() -> int:
@@ -107,28 +110,37 @@ def main() -> int:
         print(f"{args.domain} not in tools/providers.json")
         return 1
 
+    main_url = entry.get("mainUrl")
+    if not main_url:
+        print(f"{args.domain} has no mainUrl in tools/providers.json")
+        return 1
+
     name = slug_to_class(args.domain)
-    package = "com.bigbull." + name.lower()
+    package = "com.bigbull." + re.sub(r"[^a-z0-9]", "", name.lower())
+    lang = entry.get("language")
+    if not lang or lang == "?":
+        lang = "tr"
     module = ROOT / name
     files = {
         module / "build.gradle.kts": BUILD.format(
-            name=name, domain=args.domain, author=args.author, lang=entry.get("language", "tr")
+            name=name, domain=args.domain, author=args.author, lang=lang
         ),
         module / "src/main/AndroidManifest.xml": MANIFEST,
         module / f"src/main/kotlin/{package.replace('.', '/')}/{name}Plugin.kt": PLUGIN.format(
             package=package, name=name
         ),
         module / f"src/main/kotlin/{package.replace('.', '/')}/{name}Provider.kt": PROVIDER.format(
-            package=package, name=name, url=entry["mainUrl"], domain=args.domain
+            package=package, name=name, url=main_url, domain=args.domain, lang=lang
         ),
     }
 
     for path, content in files.items():
-        print(("would write " if args.dry_run else "write ") + str(path.relative_to(ROOT)))
+        rel = path.relative_to(ROOT)
+        print(("would write " if args.dry_run else "write ") + str(rel))
         if args.dry_run:
             continue
         if path.exists():
-            print(f"  exists, skipped: {path.relative_to(ROOT)}")
+            print(f"  exists, skipped: {rel}")
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
@@ -137,7 +149,9 @@ def main() -> int:
         entry["module"] = name
         entry["status"] = "scaffold"
         REGISTRY.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"\nnext: implement {name}Provider, then ./gradlew {name}:make")
+        print(f"\nnext: implement {name}Provider, then ./gradlew {name}:make")
+    else:
+        print("\ndry-run: no files written, registry unchanged")
     return 0
 
 
