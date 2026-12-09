@@ -13,6 +13,9 @@ Usage:
 Exit code 1 when any implemented provider fails, so CI can gate releases.
 """
 import argparse
+import base64
+import hashlib
+import http.client
 import json
 import os
 import pathlib
@@ -20,9 +23,9 @@ import re
 import ssl
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
-import http.client
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "tools" / "providers.json"
@@ -33,7 +36,14 @@ CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 
 
-def get(url: str, ref: str | None = None, data: bytes | None = None, timeout: int = 30, retries: int = 2, headers: dict | None = None) -> str:
+def get(
+    url: str,
+    ref: str | None = None,
+    data: bytes | None = None,
+    timeout: int = 30,
+    retries: int = 2,
+    headers: dict | None = None,
+) -> str:
     headers = {**(headers or {}), "User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"}
     if ref:
         headers["Referer"] = ref
@@ -74,7 +84,10 @@ def _registry() -> dict:
 
 
 def base(domain: str) -> str:
-    return _registry()[domain]["mainUrl"].rstrip("/")
+    entry = _registry().get(domain)
+    if not entry or not entry.get("mainUrl"):
+        raise ValueError(f"unknown or missing mainUrl for {domain}")
+    return entry["mainUrl"].rstrip("/")
 
 
 def absolute(b: str, pattern: str, text: str) -> str | None:
@@ -209,8 +222,6 @@ def _player_decrypt(html: str) -> str | None:
         from Crypto.Cipher import AES  # type: ignore
     except Exception:
         return None
-    import base64
-    import hashlib
 
     decoder = first(r"var\s+(_\w+)\s*=\s*function\s*\(\s*s\s*\)\s*\{\s*return\s+atob\(\s*s\.split\(\s*''\s*\)\.reverse\(\)\.join\(\s*''\s*\)\s*\)\s*\}", html)
     if not decoder:
@@ -241,8 +252,10 @@ def _player_decrypt(html: str) -> str | None:
     key_iv = evp(blob[8:16])
     aes = AES.new(key_iv[:32], AES.MODE_CBC, key_iv[32:48])
     plain = aes.decrypt(blob[16:])
-    plain = plain[:-plain[-1]].decode("utf-8", "replace")
-    return plain.replace(junk, "")
+    pad = plain[-1] if plain else 0
+    if pad and 1 <= pad <= 16:
+        plain = plain[:-pad]
+    return plain.decode("utf-8", "replace").replace(junk, "")
 
 
 def verify_asyaanimeleri() -> dict:
@@ -258,7 +271,6 @@ def verify_asyaanimeleri() -> dict:
     for episode in episodes:
         page = get(episode)
         embeds = re.findall(r'<iframe[^>]+src="([^"]+)"', page)
-        import base64
         for option in re.findall(r'<option[^>]+value="([^"]+)"', page):
             try:
                 decoded = base64.b64decode(option + "===").decode("utf-8", "replace")
@@ -354,6 +366,10 @@ VERIFIERS = {
 }
 
 
+def _md(value: str) -> str:
+    return str(value).replace("|", "\\|").replace("\n", " ").strip()
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--domain", help="virgülle ayrılmış domain listesi")
@@ -365,6 +381,7 @@ def main() -> int:
         domain: entry
         for domain, entry in providers.items()
         if entry.get("status") == "implemented"
+        and not entry.get("disabled")
         and (not selected or domain in selected)
     }
     if not targets:
@@ -373,10 +390,12 @@ def main() -> int:
 
     rows = []
     failures = 0
+    skipped = 0
     for domain, entry in sorted(targets.items()):
         verifier = VERIFIERS.get(domain)
         if not verifier:
             rows.append((domain, entry.get("module", "?"), "skip", "no verifier implemented"))
+            skipped += 1
             continue
         try:
             result = verifier()
@@ -395,9 +414,10 @@ def main() -> int:
         "|---|---|---|---|",
     ]
     for domain, module, status, detail in rows:
-        lines.append(f"| {domain} | {module} | {status} | {detail} |")
+        lines.append(f"| {_md(domain)} | {_md(module)} | {status} | {_md(detail)} |")
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"verified {len(rows)}: {len(rows) - failures - sum(1 for r in rows if r[2] == 'skip')} pass, {failures} fail")
+    passed = len(rows) - failures - skipped
+    print(f"verified {len(rows)}: {passed} pass, {failures} fail, {skipped} skip")
     print(f"report -> {REPORT.relative_to(ROOT)}")
     return 1 if failures else 0
 
