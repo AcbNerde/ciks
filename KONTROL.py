@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 class MainUrlUpdater:
     # AcbNerde/ciks: Cloudstream modülleri providers/ altında
     PROVIDERS_DIR = "providers"
-    # Taranmayacak özel klasörler (providers/ içinde olsa bile)
+    # providers/ içinde olsa bile taranmayacak klasörler
     ATLA = {"__Temel", "gradle", "build", ".gradle"}
 
     def __init__(self, base_dir="."):
@@ -82,7 +82,6 @@ class MainUrlUpdater:
             return False
 
         try:
-            # Yeni tam URL: eski URL'nin path/query/fragment'ini koru, sadece scheme+netloc değiştir
             eski_parsed = urlparse(eski_url if re.match(r'^[a-zA-Z]+://', eski_url) else f"http://{eski_url}")
             yeni_parsed = urlparse(yeni_domain)
             yeni_tam_url = urlunparse((
@@ -154,7 +153,6 @@ class MainUrlUpdater:
             parsed = urlparse(url if re.match(r'^[a-zA-Z]+://', url) else f"http://{url}")
             if not parsed.netloc:
                 return None
-            # Şema farkı yanlış negatif üretmesin diye normalize edilmiş döndür
             return f"{parsed.scheme or 'https'}://{parsed.netloc}"
         except Exception:
             logger.exception("_sadece_domain_al hata: %s", url)
@@ -165,7 +163,7 @@ class MainUrlUpdater:
         if not a or not b:
             return False
         pa, pb = urlparse(a), urlparse(b)
-        return (pa.netloc.lower() == pb.netloc.lower())
+        return pa.netloc.lower() == pb.netloc.lower()
 
     @property
     def mainurl_listesi(self):
@@ -179,8 +177,7 @@ class MainUrlUpdater:
         return result
 
     def _final_url_al(self, mainurl, mainurl_sadece_domain):
-        denemeler = []
-        denemeler.append(("tam", mainurl))
+        denemeler = [("tam", mainurl)]
         if mainurl_sadece_domain and mainurl_sadece_domain != mainurl:
             denemeler.append(("domain", mainurl_sadece_domain))
 
@@ -221,7 +218,6 @@ class MainUrlUpdater:
                 logger.warning("[!] Yeni domain belirlenemedi, atlandı: %s", dosya)
                 continue
 
-            # http/https farkı yok sayılarak karşılaştır
             if self._domain_esit_mi(mainurl_sadece_domain, yeni_domain):
                 logger.info(f"[i] Değişiklik yok: {mainurl_sadece_domain} ~ {yeni_domain}")
                 continue
