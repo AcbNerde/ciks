@@ -2,7 +2,7 @@
 # coding: utf-8
 
 from cloudscraper import CloudScraper
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlunparse
 import os, re, logging
 
 logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
@@ -10,27 +10,40 @@ logger = logging.getLogger(__name__)
 
 
 class MainUrlUpdater:
+    # AcbNerde/ciks: Cloudstream modülleri providers/ altında
+    PROVIDERS_DIR = "providers"
+    # providers/ içinde olsa bile taranmayacak klasörler
+    ATLA = {"__Temel", "gradle", "build", ".gradle"}
+
     def __init__(self, base_dir="."):
         self.base_dir = base_dir
-        self.oturum   = CloudScraper()
+        self.oturum = CloudScraper()
+
+    @property
+    def providers_kok(self):
+        return os.path.join(self.base_dir, self.PROVIDERS_DIR)
 
     @property
     def eklentiler(self):
+        kok = self.providers_kok
+        if not os.path.isdir(kok):
+            logger.error("providers/ dizini bulunamadı: %s", kok)
+            return []
         try:
             candidates = [
-                dosya for dosya in os.listdir(self.base_dir)
-                if os.path.isdir(os.path.join(self.base_dir, dosya))
-                   and not dosya.startswith(".")
-                   and dosya not in {"gradle", "__Temel"}
+                d for d in os.listdir(kok)
+                if os.path.isdir(os.path.join(kok, d))
+                   and not d.startswith(".")
+                   and d not in self.ATLA
             ]
             return sorted(candidates)
         except FileNotFoundError:
-            logger.error("Base dizin bulunamadı: %s", self.base_dir)
+            logger.error("providers/ dizini bulunamadı: %s", kok)
             return []
 
-    def _kt_dosyasini_bul(self, dizin, dosya_adi):
-        start = os.path.join(self.base_dir, dizin)
-        for kok, alt_dizinler, dosyalar in os.walk(start):
+    def _kt_dosyasini_bul(self, eklenti, dosya_adi):
+        start = os.path.join(self.providers_kok, eklenti)
+        for kok, _alt, dosyalar in os.walk(start):
             if dosya_adi in dosyalar:
                 return os.path.join(kok, dosya_adi)
         return None
@@ -41,9 +54,9 @@ class MainUrlUpdater:
         for eklenti in self.eklentiler:
             kt_path = self._kt_dosyasini_bul(eklenti, f"{eklenti}.kt")
             if kt_path:
-                result.append(kt_path)
+                result.append((eklenti, kt_path))
             else:
-                logger.debug("KT dosyası bulunamadı: %s/%s.kt", eklenti, eklenti)
+                logger.debug("KT dosyası bulunamadı: providers/%s/%s.kt", eklenti, eklenti)
         return result
 
     def _mainurl_bul(self, kt_dosya_yolu):
@@ -56,26 +69,41 @@ class MainUrlUpdater:
             logger.exception("Dosya okunamadı: %s", kt_dosya_yolu)
         return None
 
-    def _mainurl_guncelle(self, kt_dosya_yolu, eski_url, yeni_url):
+    def _mainurl_guncelle(self, kt_dosya_yolu, eski_url, yeni_domain):
+        """
+        mainUrl'yi günceller. Domain değişirken eski path korunur:
+          https://eski.com/api/foo  ->  https://yeni.com/api/foo
+        """
         if not eski_url:
             logger.warning("[_mainurl_guncelle] eski_url boş, atlandı: %s", kt_dosya_yolu)
             return False
-        if not yeni_url:
-            logger.warning("[_mainurl_guncelle] yeni_url boş, atlandı: %s", kt_dosya_yolu)
+        if not yeni_domain:
+            logger.warning("[_mainurl_guncelle] yeni_domain boş, atlandı: %s", kt_dosya_yolu)
             return False
 
         try:
+            eski_parsed = urlparse(eski_url if re.match(r'^[a-zA-Z]+://', eski_url) else f"http://{eski_url}")
+            yeni_parsed = urlparse(yeni_domain)
+            yeni_tam_url = urlunparse((
+                yeni_parsed.scheme or eski_parsed.scheme or "https",
+                yeni_parsed.netloc,
+                eski_parsed.path,
+                eski_parsed.params,
+                eski_parsed.query,
+                eski_parsed.fragment,
+            ))
+
             with open(kt_dosya_yolu, "r+", encoding="utf-8") as file:
                 icerik = file.read()
                 yeni_icerik, adet = re.subn(
                     r'(override\s+var\s+mainUrl\s*=\s*["\'])([^"\']+)(["\'])',
-                    lambda m: m.group(1) + yeni_url + m.group(3),
+                    lambda m: m.group(1) + yeni_tam_url + m.group(3),
                     icerik,
                     flags=re.IGNORECASE
                 )
                 if adet == 0:
                     logger.warning("[!] Beklenen atama bulunamadı, fallback replace deneniyor: %s", kt_dosya_yolu)
-                    yeni_icerik = icerik.replace(eski_url, yeni_url)
+                    yeni_icerik = icerik.replace(eski_url, yeni_tam_url)
 
                 if yeni_icerik == icerik:
                     logger.info("[i] Değişiklik yok: %s", kt_dosya_yolu)
@@ -86,11 +114,11 @@ class MainUrlUpdater:
                 file.truncate()
             return True
         except Exception:
-            logger.exception("[!] _mainurl_guncelle başarısız: %s -> %s (%s)", eski_url, yeni_url, kt_dosya_yolu)
+            logger.exception("[!] _mainurl_guncelle başarısız: %s -> %s (%s)", eski_url, yeni_domain, kt_dosya_yolu)
             return False
 
     def _versiyonu_artir(self, build_gradle_yolu):
-        # 🔧 Desen genişletildi: tırnaklı, yorumlu, tam sayı varyantlarını yakalar
+        # versionName değil, sadece 'version = N' satırını artırır
         try:
             with open(build_gradle_yolu, "r+", encoding="utf-8") as file:
                 icerik = file.read()
@@ -125,31 +153,31 @@ class MainUrlUpdater:
             parsed = urlparse(url if re.match(r'^[a-zA-Z]+://', url) else f"http://{url}")
             if not parsed.netloc:
                 return None
-            return f"{parsed.scheme}://{parsed.netloc}"
+            return f"{parsed.scheme or 'https'}://{parsed.netloc}"
         except Exception:
             logger.exception("_sadece_domain_al hata: %s", url)
             return None
 
+    def _domain_esit_mi(self, a, b):
+        """http/https farkını yok sayarak domain karşılaştırır."""
+        if not a or not b:
+            return False
+        pa, pb = urlparse(a), urlparse(b)
+        return pa.netloc.lower() == pb.netloc.lower()
+
     @property
     def mainurl_listesi(self):
         result = {}
-        for kt_dosya_yolu in self.kt_dosyalari:
+        for eklenti, kt_dosya_yolu in self.kt_dosyalari:
             mainurl = self._mainurl_bul(kt_dosya_yolu)
             if mainurl:
-                result[kt_dosya_yolu] = mainurl
+                result[eklenti] = (kt_dosya_yolu, mainurl)
             else:
                 logger.warning("[!] mainUrl bulunamadı: %s", kt_dosya_yolu)
         return result
 
     def _final_url_al(self, mainurl, mainurl_sadece_domain):
-        """
-        🔧 YENİ: Hem tam URL'yi hem domain kökünü dener.
-        Cloudflare/redirect durumlarında daha güvenilir tespit sağlar.
-        """
-        denemeler = []
-        # 1) Tam URL (API endpoint) — gerçek domain değişimi burada görülür
-        denemeler.append(("tam", mainurl))
-        # 2) Domain kökü (fallback)
+        denemeler = [("tam", mainurl)]
         if mainurl_sadece_domain and mainurl_sadece_domain != mainurl:
             denemeler.append(("domain", mainurl_sadece_domain))
 
@@ -166,14 +194,7 @@ class MainUrlUpdater:
         return None
 
     def guncelle(self):
-        for dosya, mainurl in self.mainurl_listesi.items():
-            try:
-                relative_path = os.path.relpath(dosya, self.base_dir)
-                eklenti_adi = relative_path.split(os.sep)[0]
-            except Exception:
-                logger.warning("[!] Eklenti adı belirlenemedi: %s", dosya)
-                continue
-
+        for eklenti_adi, (dosya, mainurl) in self.mainurl_listesi.items():
             logger.info(f"[~] Kontrol Ediliyor : {eklenti_adi}")
 
             if not mainurl:
@@ -185,7 +206,6 @@ class MainUrlUpdater:
                 logger.warning("[!] mainUrl parse edilemedi, atlandı: %s -> %s", dosya, mainurl)
                 continue
 
-            # 🔧 Tam URL + domain kökü deneniyor
             final_url = self._final_url_al(mainurl, mainurl_sadece_domain)
             if not final_url:
                 logger.warning("[!] Final URL alınamadı, atlandı: %s", mainurl)
@@ -198,14 +218,16 @@ class MainUrlUpdater:
                 logger.warning("[!] Yeni domain belirlenemedi, atlandı: %s", dosya)
                 continue
 
-            if mainurl_sadece_domain == yeni_domain:
-                logger.info(f"[i] Değişiklik yok: {mainurl_sadece_domain} == {yeni_domain}")
+            if self._domain_esit_mi(mainurl_sadece_domain, yeni_domain):
+                logger.info(f"[i] Değişiklik yok: {mainurl_sadece_domain} ~ {yeni_domain}")
                 continue
 
             try:
                 changed = self._mainurl_guncelle(dosya, mainurl, yeni_domain)
                 if changed:
-                    build_gradle_yolu = os.path.join(self.base_dir, eklenti_adi, "build.gradle.kts")
+                    build_gradle_yolu = os.path.join(
+                        self.providers_kok, eklenti_adi, "build.gradle.kts"
+                    )
                     yeni_v = self._versiyonu_artir(build_gradle_yolu)
                     if yeni_v is not None:
                         logger.info(f"[»] {mainurl} -> {yeni_domain} (version -> {yeni_v})")
