@@ -34,6 +34,7 @@ TIMEOUT = 12
 
 def probe(url: str, retries: int = 1, redirects: int = 3) -> dict:
     started = time.time()
+    last_err = ""
     for scheme in ("https://", "http://"):
         target = url if url.startswith("http") else scheme + url
         try:
@@ -56,11 +57,11 @@ def probe(url: str, retries: int = 1, redirects: int = 3) -> dict:
                 return probe(nxt, retries, redirects - 1)
             return {"http": exc.code, "ms": int((time.time() - started) * 1000)}
         except Exception as exc:  # noqa: BLE001 - health probe, any failure is data
-            err = f"{type(exc).__name__}: {exc}"[:140]
+            last_err = f"{type(exc).__name__}: {exc}"[:140]
     if retries:
         time.sleep(1.5)
-        return probe(url, retries - 1)
-    return {"http": None, "err": err, "ms": int((time.time() - started) * 1000)}
+        return probe(url, retries - 1, redirects)
+    return {"http": None, "err": last_err, "ms": int((time.time() - started) * 1000)}
 
 
 def health_of(result: dict) -> str:
@@ -74,10 +75,15 @@ def health_of(result: dict) -> str:
     return "dead"
 
 
+def _md_cell(value: str) -> str:
+    """Markdown tablosunda hücreyi bozmayacak şekilde kaçır."""
+    return str(value).replace("|", "\\|").replace("\n", " ").strip()
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=0)
-    parser.add_argument("--only", choices=["dead", "blocked", "all"], default="all")
+    parser.add_argument("--only", choices=["dead", "blocked", "error", "all"], default="all")
     parser.add_argument("--workers", type=int, default=24)
     args = parser.parse_args()
 
@@ -132,8 +138,8 @@ def main() -> int:
     for domain in rows:
         entry = providers[domain]
         lines.append(
-            f"| {domain} | {entry['health']} | {entry['http'] or '-'} | "
-            f"{entry.get('latencyMs') or '-'} ms | {entry.get('title', '')[:60]} |"
+            f"| {_md_cell(domain)} | {entry['health']} | {entry['http'] or '-'} | "
+            f"{entry.get('latencyMs') or '-'} ms | {_md_cell(entry.get('title', '')[:60])} |"
         )
     lines += [
         "",
