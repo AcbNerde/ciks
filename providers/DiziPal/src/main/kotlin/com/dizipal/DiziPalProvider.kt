@@ -49,7 +49,7 @@ import org.jsoup.nodes.Element
  * Her iki CDN de isteklerde oynatıcı sayfasını `Referer` olarak şart koşar.
  */
 class DiziPalProvider : MainAPI() {
-    override var mainUrl = "https://dizipal1593.com"
+    override var mainUrl = "https://dizipal1602.com"
     override var name = "DiziPal"
     override var lang = "tr"
     override val hasMainPage = true
