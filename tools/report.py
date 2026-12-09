@@ -10,6 +10,7 @@ Usage:
 import html
 import json
 import pathlib
+import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
@@ -453,15 +454,18 @@ td.mono {
 
 
 def clean_text(val: str) -> str:
-    return (
-        html.unescape(val or "")
-        .replace("\u2014", "-")
+    if val is None:
+        return ""
+    text = html.unescape(str(val))
+    text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+    text = (
+        text.replace("\u2014", "-")
         .replace("\u2013", "-")
         .replace("\u2026", "")
         .replace("...", "")
         .replace("\ufffd", "")
-        .strip()
     )
+    return text.strip()
 
 
 def load_jsonl(path: pathlib.Path) -> list[dict]:
@@ -470,15 +474,17 @@ def load_jsonl(path: pathlib.Path) -> list[dict]:
     rows = []
     for line in path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
-        if line:
-            try:
-                rows.append(json.loads(line))
-            except json.JSONDecodeError:
-                continue
+        if not line:
+            continue
+        try:
+            rows.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
     return rows
 
 
 def sparkline(values: list[int], width: int = 720, height: int = 72) -> str:
+    values = [v for v in values if isinstance(v, (int, float))]
     if not values:
         return '<p class="card-sub">Henüz sağlık geçmişi yok. Önce tools/check.py çalıştırın.</p>'
     lo, hi = min(values), max(values)
@@ -492,8 +498,12 @@ def sparkline(values: list[int], width: int = 720, height: int = 72) -> str:
         f'<svg class="spark" viewBox="0 0 {width} {height}" width="100%" height="{height}" '
         f'role="img" aria-label="Zaman içinde sağlıklı sağlayıcı sayısı">'
         f'<polyline fill="none" stroke="var(--accent-a)" stroke-width="2" points="{points}"/>'
-        f'</svg>'
+        f"</svg>"
     )
+
+
+def count_verify(verify: str, needle: str) -> int:
+    return len(re.findall(rf"\|\s*{re.escape(needle)}\s*\|", verify, re.IGNORECASE))
 
 
 def main() -> int:
@@ -503,25 +513,29 @@ def main() -> int:
 
     implemented = {d: e for d, e in registry.items() if e.get("status") == "implemented"}
     planned = {d: e for d, e in registry.items() if e.get("status") == "planned"}
+
     counts = {"ok": 0, "blocked": 0, "error": 0, "dead": 0, "unknown": 0}
     for entry in registry.values():
-        counts[entry.get("health") or "unknown"] = counts.get(entry.get("health") or "unknown", 0) + 1
+        key = entry.get("health") or "unknown"
+        counts[key] = counts.get(key, 0) + 1
 
     ok_series = [h.get("ok", 0) for h in history][-30:]
     last = clean_text(history[-1]["ts"]) if history else "çalıştırılmadı"
-    verify_pass = verify.count("| pass |")
-    verify_fail = verify.count("| FAIL |")
+    verify_pass = count_verify(verify, "pass")
+    verify_fail = count_verify(verify, "FAIL")
 
     rows = []
     for domain, entry in sorted(implemented.items()):
         health = clean_text(entry.get("health", "unknown"))
         cls = {"ok": "ok", "blocked": "warn", "dead": "bad"}.get(health, "warn")
         title_clean = clean_text(entry.get("title", ""))[:64]
+        latency = entry.get("latencyMs")
+        latency_txt = f"{latency}\u00a0ms" if latency else "-"
         rows.append(
             f"<tr><td class='mono'>{html.escape(clean_text(domain))}</td>"
             f"<td>{html.escape(clean_text(entry.get('module', '')))}</td>"
             f"<td><span class='pill {cls}'>{html.escape(health)}</span></td>"
-            f"<td class='mono'>{entry.get('latencyMs') or 0}\u00a0ms</td>"
+            f"<td class='mono'>{latency_txt}</td>"
             f"<td>{html.escape(title_clean)}</td></tr>"
         )
 
@@ -531,7 +545,7 @@ def main() -> int:
         f"<td><span class='pill bad'>{html.escape(clean_text(e.get('health') or 'unknown'))}</span></td>"
         f"<td class='mono'>{len(e.get('mirrors') or [])}</td></tr>"
         for d, e in sorted(registry.items())
-        if e.get("status") == "planned" and e.get("health") not in ("ok", None)
+        if e.get("status") == "planned" and e.get("health") != "ok"
     ]
 
     demand = sorted(
