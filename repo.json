@@ -1,6 +1,6 @@
 {
-  "name": "BigBullApp",
-  "description": "Cloudstream için Türkçe film, dizi, anime, çizgi film ve canlı TV eklentileri",
+  "name": "Efa",
+  "description": "Türkçe film, dizi, anime, çizgi film ve canlı TV eklentileri",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/AcbNerde/ciks/refs/heads/builds/plugins.json"
