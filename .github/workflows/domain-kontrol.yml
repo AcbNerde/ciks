@@ -38,7 +38,7 @@ jobs:
           pip install setuptools wheel cloudscraper pycryptodome
 
       - name: Betiği Çalıştır
-        run: python tools/KONTROL.py
+        run: python KONTROL.py
 
       - name: Commit ve Push
         id: commit
