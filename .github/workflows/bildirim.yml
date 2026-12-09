@@ -47,8 +47,6 @@ jobs:
           fi
 
           CUR_VERSION=$(grep -m1 '^## \[' CHANGELOG.md | sed -nE 's/^## \[([^]]+)\].*/\1/p')
-          # Zincir push'ta "önceki sağlayıcı commit" hâlâ aynı sürümün içinde kalır;
-          # sürüm karşılaştırması PUSH-ÖNCESİ sınır (github.event.before) üzerinden yapılır.
           BEFORE=${{ github.event.before }}
           PREV_VERSION=""
           if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
@@ -81,7 +79,7 @@ jobs:
           [ -n "$VERSION" ] && VERSION_LABEL=" v${VERSION}"
           ANCHOR=$(printf '%s' "$HEADING" | tr '[:upper:]' '[:lower:]' \
             | sed -E 's/^##[[:space:]]*//; s/[^a-z0-9 -]//g; s/ +/-/g; s/^-+//; s/-+$//')
-          LINK="https://github.com/F0Rextasy/bigbullapp-cs/blob/master/CHANGELOG.md"
+          LINK="https://github.com/AcbNerde/ciks/blob/master/CHANGELOG.md"
           [ -n "$ANCHOR" ] && LINK="${LINK}#${ANCHOR}"
           TEXT=$(printf '<b>🚀 BigBullApp güncellemesi%s</b>%s%s%s%s<a href="%s">→ Güncelleme notu</a>' \
             "$VERSION_LABEL" "$NL" "$NL" "$DETAILS" "$NL" "$LINK")
