@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-11-03",
   "providers": {
     "asyalog.co": {
       "id": "asyalog-co",
@@ -9,13 +9,8 @@
       "http": 200,
       "title": "Asyalog - En Güncel Asya Dizileri Çevirileri Burada!",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
-      "poolNames": [
-        "AsyaLog"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
+      "poolNames": ["AsyaLog"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -30,12 +25,8 @@
       "http": 200,
       "title": "DiziBOX - Yabancı Dizi izle, Yabancı Diziler",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziBox"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziBox"],
       "source": "manual",
       "module": "Dizibox",
       "health": "ok",
@@ -52,12 +43,8 @@
       "http": 200,
       "title": "Dizibox İzle - Güncel Yabancı Dizi izle, HD Diziler izle",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziBox"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziBox"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -71,14 +58,10 @@
       "mainUrl": "https://diziyou.one",
       "status": "implemented",
       "http": 200,
-      "title": "Diziyou - Türkçe Dublaj &amp; Altyazılı Yabancı Dizi İzle",
+      "title": "Diziyou - Türkçe Dublaj & Altyazılı Yabancı Dizi İzle",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziYou"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziYou"],
       "source": "manual",
       "module": "DiziYou",
       "health": "ok",
@@ -92,17 +75,14 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
       "module": "AsyaAnimeleri",
       "pipeline": "planned",
       "source": "manual",
       "http": 200,
       "checked": "2026-10-29T19:23:07Z",
       "latencyMs": 465,
-      "title": "Asya Animeleri - Anime izle | Donghua izle | Animeler | Türkanime | Donghua Anime, Türkçe Altyazılı Anime izle , Türkçe "
+      "title": "Asya Animeleri - Anime izle | Donghua izle | Animeler | Türkanime | Donghua Anime, Türkçe Altyazılı Anime izle"
     },
     "kultfilmler.net": {
       "id": "kultfilmler-net",
@@ -111,9 +91,7 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
+      "tvTypes": ["Movie"],
       "module": "Kultfilmler",
       "pipeline": "planned",
       "source": "manual",
@@ -129,29 +107,23 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
       "module": "Yabancidizi",
       "pipeline": "planned",
       "source": "manual",
       "http": 200,
       "checked": "2026-10-29T19:23:07Z",
       "latencyMs": 1168,
-      "title": "Yabancı Dizi İzle, Film İzle, Anime İzle | Türkçe Dublaj &amp; Altyazılı | Yabancıdizi - Yabancı Dizi, İzle, Film İzle, "
+      "title": "Yabancı Dizi İzle, Film İzle, Anime İzle | Türkçe Dublaj & Altyazılı | Yabancıdizi"
     },
     "dizi83.life": {
-      "id": "dizi82-life",
+      "id": "dizi83-life",
       "name": "DiziLife",
       "mainUrl": "https://dizi83.life",
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
       "module": "DiziLife",
       "pipeline": "planned",
       "source": "other-repos",
@@ -167,10 +139,7 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
       "module": "Diziasia",
       "pipeline": "planned",
       "source": "other-repos",
@@ -186,10 +155,7 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
       "module": "Anizium",
       "pipeline": "planned",
       "source": "other-repos",
@@ -205,9 +171,7 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
+      "tvTypes": ["TvSeries"],
       "module": "Onepacetr",
       "pipeline": "planned",
       "source": "other-repos",
@@ -223,10 +187,7 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
       "module": "Dizikorea3",
       "pipeline": "planned",
       "source": "other-repos",
@@ -242,9 +203,7 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
+      "tvTypes": ["TvSeries"],
       "module": "Cizgimax",
       "pipeline": "planned",
       "source": "other-repos",
@@ -260,16 +219,14 @@
       "status": "implemented",
       "health": "ok",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
+      "tvTypes": ["TvSeries"],
       "module": "Sezonlukdizi",
       "pipeline": "planned",
       "source": "other-repos",
       "http": 200,
       "checked": "2026-10-29T19:23:07Z",
       "latencyMs": 310,
-      "title": "Sezonluk Dizi izle - 1080p yabanc� dizi izle"
+      "title": "Sezonluk Dizi izle - 1080p yabancı dizi izle"
     },
     "turkanime.info": {
       "id": "turkanime-info",
@@ -444,13 +401,8 @@
       "http": 200,
       "title": "",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
-      "poolNames": [
-        "DiziPod"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
+      "poolNames": ["DiziPod"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -465,13 +417,8 @@
       "http": 200,
       "title": "Set Film izle | HD Film | Yabancı Dizi",
       "language": "tr",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "poolNames": [
-        "SetFilmIzle"
-      ],
+      "tvTypes": ["Movie", "TvSeries"],
+      "poolNames": ["SetFilmIzle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -486,13 +433,8 @@
       "http": 200,
       "title": "TLC | Gerçek Hikayeler, Belgesel, Dizi",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Live"
-      ],
-      "poolNames": [
-        "TLCtr"
-      ],
+      "tvTypes": ["TvSeries", "Live"],
+      "poolNames": ["TLCtr"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -507,14 +449,8 @@
       "http": 200,
       "title": "Web Drama Turkey - Kore, Çin, Japon Dizileri İzle",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie",
-        "Anime"
-      ],
-      "poolNames": [
-        "WebdramaTurkey2"
-      ],
+      "tvTypes": ["TvSeries", "Movie", "Anime"],
+      "poolNames": ["WebdramaTurkey2"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -527,15 +463,10 @@
       "mainUrl": "https://dramadizilerim.com",
       "status": "implemented",
       "http": 200,
-      "title": "Drama Dizilerim - Dikey Mini Dizi &amp; Kısa Dizi İzle (Türkçe Dublaj &amp; Altyazılı)",
+      "title": "Drama Dizilerim - Dikey Mini Dizi & Kısa Dizi İzle (Türkçe Dublaj & Altyazılı)",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
-      "poolNames": [
-        "DramaDizilerim"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
+      "poolNames": ["DramaDizilerim"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -550,12 +481,8 @@
       "http": 200,
       "title": "dizibaL: Online Dizi Arşivi - Altyazılı Yabancı Diziler",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziBal"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziBal"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -570,12 +497,8 @@
       "http": 200,
       "title": "Film izle | Türkçe Dublaj film izle ⚡️ FilmEkseni",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "FilmEkseni"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["FilmEkseni"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -590,13 +513,8 @@
       "http": 200,
       "title": "Asyawatch - Web Drama Turkey | Kore, Asya Dizileri izle",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
-      "poolNames": [
-        "AsyaWatch"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
+      "poolNames": ["AsyaWatch"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -611,13 +529,8 @@
       "http": 200,
       "title": "HDFilmizle - Yabancı dizi izle - Film izle",
       "language": "tr",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "poolNames": [
-        "HDFilmizle"
-      ],
+      "tvTypes": ["Movie", "TvSeries"],
+      "poolNames": ["HDFilmizle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -630,14 +543,10 @@
       "mainUrl": "https://lovefilmizle.net",
       "status": "implemented",
       "http": 200,
-      "title": "Film izle 2026 | HD &amp; 4K Türkçe Dublaj Altyazılı | LoveFilm",
+      "title": "Film izle 2026 | HD & 4K Türkçe Dublaj Altyazılı | LoveFilm",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "LoveFilm"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["LoveFilm"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-29T19:23:07Z",
@@ -652,29 +561,21 @@
       "http": 200,
       "title": "AnimeciX - Türkçe Anime Bilgi ve Paylaşım Platformu",
       "language": "tr",
-      "tvTypes": [
-        "Anime"
-      ],
-      "poolNames": [
-        "AnimeciX"
-      ],
+      "tvTypes": ["Anime"],
+      "poolNames": ["AnimeciX"],
       "source": "provider-source",
       "module": "AnimeciX"
     },
     "dizilla.la": {
-      "id": "dizilla-now",
+      "id": "dizilla-la",
       "name": "Dizilla",
       "mainUrl": "https://dizilla.la",
       "status": "implemented",
       "http": 200,
       "title": "",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Dizilla"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Dizilla"],
       "source": "provider-source",
       "module": "Dizilla"
     },
@@ -686,13 +587,8 @@
       "http": 200,
       "title": "Yabancı Dizi ve film izle - Selcukflix",
       "language": "tr",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "poolNames": [
-        "SelcukFlix"
-      ],
+      "tvTypes": ["Movie", "TvSeries"],
+      "poolNames": ["SelcukFlix"],
       "source": "provider-source",
       "module": "SelcukFlix"
     },
@@ -704,12 +600,8 @@
       "http": 200,
       "title": "Film izle | Türkçe Dublaj HD Yabancı Filmler | Sinema CC",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "SinemaCX"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["SinemaCX"],
       "source": "provider-source",
       "module": "SinemaCX"
     },
@@ -721,12 +613,8 @@
       "http": 200,
       "title": "Animeler.live | Türkçe Altyazılı Anime İzle",
       "language": "tr",
-      "tvTypes": [
-        "Anime"
-      ],
-      "poolNames": [
-        "Animeler"
-      ],
+      "tvTypes": ["Anime"],
+      "poolNames": ["Animeler"],
       "source": "provider-source",
       "module": "Animeler"
     },
@@ -738,12 +626,8 @@
       "http": 200,
       "title": "Matrix",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "HDFilmDelisi"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["HDFilmDelisi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T02:40:42Z",
@@ -758,12 +642,8 @@
       "http": 200,
       "title": "Abuk Sabuk Bir Film",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "YesilCamTv"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["YesilCamTv"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T02:54:02Z",
@@ -778,12 +658,8 @@
       "http": 200,
       "title": "Frieren: Beyond Journey's End",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "SonAnime"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["SonAnime"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:23:32Z",
@@ -798,12 +674,8 @@
       "http": 200,
       "title": "Summer Vacation 2026 Kore",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "AsyaLuna"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["AsyaLuna"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:25:57Z",
@@ -818,12 +690,8 @@
       "http": 200,
       "title": "Head 2 Head 1. Bölüm",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziCaN"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziCaN"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:27:47Z",
@@ -838,12 +706,8 @@
       "http": 200,
       "title": "Welcome back, First love. 1. Sezon 4. Bölüm",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Dizirella"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Dizirella"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:28:30Z",
@@ -858,12 +722,8 @@
       "http": 200,
       "title": "Turbulent Love 2026 Çin",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "AsyaBox"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["AsyaBox"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:33:17Z",
@@ -878,12 +738,8 @@
       "http": 200,
       "title": "Film",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziBoxTv"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziBoxTv"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:36:03Z",
@@ -898,12 +754,8 @@
       "http": 200,
       "title": "Breaking Bad",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DDizimag"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DDizimag"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:37:24Z",
@@ -918,12 +770,8 @@
       "http": 200,
       "title": "Breaking 2022",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "TurkceDizi"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["TurkceDizi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:39:13Z",
@@ -938,12 +786,8 @@
       "http": 200,
       "title": "Blind Woman",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Asyadizileriizle"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Asyadizileriizle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T03:41:00Z",
@@ -958,12 +802,8 @@
       "http": 200,
       "title": "CanlıDizi",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "CanliDizi"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["CanliDizi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T04:47:36Z",
@@ -978,12 +818,8 @@
       "http": 200,
       "title": "Canlı Yayın Kanalları",
       "language": "tr",
-      "tvTypes": [
-        "Live"
-      ],
-      "poolNames": [
-        "CanliYayinKanallari"
-      ],
+      "tvTypes": ["Live"],
+      "poolNames": ["CanliYayinKanallari"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T05:13:10Z",
@@ -998,12 +834,8 @@
       "http": 200,
       "title": "Level One Loser, Maxxx Level Lover 1. Bölüm",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Weboo"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Weboo"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T06:17:42Z",
@@ -1018,12 +850,8 @@
       "http": 200,
       "title": "Built in Love 2026 Tayland",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Dizifon"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Dizifon"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T06:29:15Z",
@@ -1038,12 +866,8 @@
       "http": 200,
       "title": "Love on Hire 2026 Tayland 2.Bölüm",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "AsyaDizi"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["AsyaDizi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T06:31:26Z",
@@ -1058,12 +882,8 @@
       "http": 200,
       "title": "Built in Love 2026 Tayland",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "BirAsyaDizi"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["BirAsyaDizi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T06:34:24Z",
@@ -1078,12 +898,8 @@
       "http": 200,
       "title": "Sisu 2, Sisu: Road to Revenge",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "Filmizyon"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["Filmizyon"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T06:50:49Z",
@@ -1098,12 +914,8 @@
       "http": 200,
       "title": "Love of Your Life",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "DiziAbi"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["DiziAbi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T08:17:08Z",
@@ -1118,12 +930,8 @@
       "http": 200,
       "title": "Saplantı",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "Dizigom"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["Dizigom"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T08:23:25Z",
@@ -1138,12 +946,8 @@
       "http": 200,
       "title": "Matrix Resurrections",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "HDFilmDiziIzle"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["HDFilmDiziIzle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T11:50:29Z",
@@ -1158,12 +962,8 @@
       "http": 200,
       "title": "MinikaGO",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "MinikaGO"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["MinikaGO"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T00:00:00Z",
@@ -1178,12 +978,8 @@
       "http": 200,
       "title": "StarTV",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "StarTV"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["StarTV"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T00:00:00Z",
@@ -1198,12 +994,8 @@
       "http": 200,
       "title": "One Piece",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "AniArsiv"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["AniArsiv"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-30T22:39:28Z",
@@ -1218,12 +1010,8 @@
       "http": 200,
       "title": "Breaking Bad",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DiziBol"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DiziBol"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T06:08:36Z",
@@ -1238,12 +1026,8 @@
       "http": 200,
       "title": "Street Fighter",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "Sinemakolik"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["Sinemakolik"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T06:51:23Z",
@@ -1258,12 +1042,8 @@
       "http": 200,
       "title": "Yok Böyle Bir Aşk!",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "NetFilmizle"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["NetFilmizle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T06:54:32Z",
@@ -1278,12 +1058,8 @@
       "http": 200,
       "title": "İlk Bakışta Aşk’ın İstatistiksel Olasılığı",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "UltraFilmizle"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["UltraFilmizle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T07:05:09Z",
@@ -1298,12 +1074,8 @@
       "http": 200,
       "title": "Sevdan Bir Ateş",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "ShowTV"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["ShowTV"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T07:26:57Z",
@@ -1318,12 +1090,8 @@
       "http": 200,
       "title": "Uzak Şehir",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "KanalD"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["KanalD"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T07:36:58Z",
@@ -1338,12 +1106,8 @@
       "http": 200,
       "title": "MasterChef Türkiye",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "TV8"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["TV8"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T07:42:16Z",
@@ -1358,12 +1122,8 @@
       "http": 200,
       "title": "Alaska'nın Mega Makineleri",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "DMAX"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["DMAX"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T07:53:04Z",
@@ -1379,12 +1139,8 @@
       "http": 200,
       "title": "Aşk ve Taht Dizisi",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "ATV"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["ATV"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T08:06:49Z",
@@ -1399,12 +1155,8 @@
       "http": 200,
       "title": "Aşk ve Yaşam",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "DiziFilmIzle"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["DiziFilmIzle"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T10:43:13Z",
@@ -1419,12 +1171,8 @@
       "http": 200,
       "title": "Deokwave",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Deokwave"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Deokwave"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T11:48:07Z",
@@ -1439,12 +1187,8 @@
       "http": 200,
       "title": "Bir Başkadır",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "HDFilmizleBest"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["HDFilmizleBest"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T12:50:29Z",
@@ -1459,12 +1203,8 @@
       "http": 200,
       "title": "Aşk ve Yaşam",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "HDFilmCehennemi2"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["HDFilmCehennemi2"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T12:50:30Z",
@@ -1480,12 +1220,8 @@
       "http": 200,
       "title": "MinikaCocuk",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "MinikaCocuk"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["MinikaCocuk"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T13:05:27Z",
@@ -1500,12 +1236,8 @@
       "http": 200,
       "title": "CizgiSite",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "CizgiSite"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["CizgiSite"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T13:53:15Z",
@@ -1520,12 +1252,8 @@
       "http": 200,
       "title": "Dizibaba",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "Dizibaba"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["Dizibaba"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T19:42:00Z",
@@ -1540,12 +1268,8 @@
       "http": 200,
       "title": "Dizilab",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries"
-      ],
-      "poolNames": [
-        "Dizilab"
-      ],
+      "tvTypes": ["TvSeries"],
+      "poolNames": ["Dizilab"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T19:35:00Z",
@@ -1560,12 +1284,8 @@
       "http": 200,
       "title": "Sinezy",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "Sinezy"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["Sinezy"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T17:55:00Z",
@@ -1580,12 +1300,8 @@
       "http": 200,
       "title": "Dizigecesi",
       "language": "tr",
-      "tvTypes": [
-        "Movie"
-      ],
-      "poolNames": [
-        "Dizigecesi"
-      ],
+      "tvTypes": ["Movie"],
+      "poolNames": ["Dizigecesi"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-10-31T20:41:00Z",
@@ -1600,14 +1316,9 @@
       "http": 520,
       "title": "",
       "language": "tr",
-      "tvTypes": [
-        "Live",
-        "Movie",
-        "TvSeries"
-      ],
+      "tvTypes": ["Live", "Movie", "TvSeries"],
       "source": "provider-source",
       "health": "unknown",
-      "module": null,
       "disabled": true,
       "modules": [
         "InatListe1Tr",
@@ -1641,20 +1352,11 @@
       "http": 520,
       "title": "",
       "language": "tr",
-      "tvTypes": [
-        "Live",
-        "Movie",
-        "TvSeries"
-      ],
+      "tvTypes": ["Live", "Movie", "TvSeries"],
       "source": "provider-source",
       "health": "unknown",
-      "module": null,
       "disabled": true,
-      "modules": [
-        "InatSpor",
-        "InatDerbiler",
-        "InatTod"
-      ]
+      "modules": ["InatSpor", "InatDerbiler", "InatTod"]
     },
     "inattv257.cfd": {
       "id": "inattv257-cfd",
@@ -1664,18 +1366,11 @@
       "http": 520,
       "title": "",
       "language": "tr",
-      "tvTypes": [
-        "Live",
-        "Movie",
-        "TvSeries"
-      ],
+      "tvTypes": ["Live", "Movie", "TvSeries"],
       "source": "provider-source",
       "health": "unknown",
-      "module": null,
       "disabled": true,
-      "modules": [
-        "InatPremium"
-      ]
+      "modules": ["InatPremium"]
     },
     "4k.filmizleeeee.cfd": {
       "id": "4k-filmizleeeee-cfd",
@@ -1685,14 +1380,9 @@
       "http": 520,
       "title": "",
       "language": "tr",
-      "tvTypes": [
-        "Live",
-        "Movie",
-        "TvSeries"
-      ],
+      "tvTypes": ["Live", "Movie", "TvSeries"],
       "source": "provider-source",
       "health": "unknown",
-      "module": null,
       "disabled": true,
       "modules": [
         "Inat4k01Exo",
@@ -1715,13 +1405,8 @@
       "http": 200,
       "title": "Dizipal | Dizipal Orijinal | Dizipal Güncel",
       "language": "tr",
-      "tvTypes": [
-        "TvSeries",
-        "Movie"
-      ],
-      "poolNames": [
-        "DiziPal"
-      ],
+      "tvTypes": ["TvSeries", "Movie"],
+      "poolNames": ["DiziPal"],
       "source": "provider-source",
       "health": "ok",
       "checked": "2026-11-03T21:16:05Z",
