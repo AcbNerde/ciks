@@ -61,7 +61,8 @@ jobs:
           SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
           TOOL="$SDK/cmdline-tools/latest/bin/sdkmanager"
           if [ ! -x "$TOOL" ]; then TOOL="$(command -v sdkmanager)"; fi
-          yes | "$TOOL" --licenses >/dev/null 2>&1 || true
+
+          { yes || true; } | "$TOOL" --licenses >/dev/null 2>&1 || true
           "$TOOL" "platforms;android-35" "build-tools;35.0.0" >/dev/null
 
       - name: Eklentileri derle
