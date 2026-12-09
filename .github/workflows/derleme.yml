@@ -1,74 +1,104 @@
-name: Derleme
+name: Domain Değişiklik Kontrolü
 
 concurrency:
-  group: "build"
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 on:
-  push:
-    branches:
-      - master
-      - main
-    paths-ignore:
-      - "**/*.md"
-      - ".github/workflows/**"
-      - "repo.json"
-      - "tools/**"
-      - "research/**"
   workflow_dispatch:
-
-permissions:
-  contents: write
+  schedule:
+    - cron: '25 */6 * * *'
 
 jobs:
-  build:
+  DomainKontrol:
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      actions: write
+
     steps:
-      - name: Kaynak kodu çek
+      - name: Depoyu Çek
         uses: actions/checkout@v4
         with:
-          path: "src"
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
 
-      - name: builds dalını çek
-        uses: actions/checkout@v4
+      - name: Python Kur
+        uses: actions/setup-python@v5
         with:
-          ref: "builds"
-          path: "builds"
+          python-version: "3.11"
 
-      - name: Eski çıktıları temizle
-        run: rm -f "$GITHUB_WORKSPACE"/builds/*.cs3
+      - name: Python Sürümünü Göster
+        run: python --version
 
-      - name: JDK 17 kur
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "17"
-
-      - name: Android SDK paketleri
+      - name: Gereksinimleri Yükle
         run: |
-          SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
-          TOOL="$SDK/cmdline-tools/latest/bin/sdkmanager"
-          if [ ! -x "$TOOL" ]; then TOOL="$(command -v sdkmanager)"; fi
-          yes | "$TOOL" --licenses >/dev/null 2>&1 || true
-          "$TOOL" "platforms;android-35" "build-tools;35.0.0" >/dev/null
+          python -m pip install --upgrade pip
+          pip install setuptools wheel cloudscraper pycryptodome
 
-      - name: Eklentileri derle
-        run: |
-          cd "$GITHUB_WORKSPACE/src"
-          chmod +x gradlew
-          ./gradlew make makePluginsJson --console=plain
-          cp providers/*/build/*.cs3 "$GITHUB_WORKSPACE/builds" || { echo "cs3 üretilemedi"; exit 1; }
-          cp build/plugins.json "$GITHUB_WORKSPACE/builds"
+      - name: Betiği Çalıştır
+        run: python KONTROL.py
 
-      - name: builds dalını yayınla
+      # 🔧 Değişiklik tespiti daha sağlam + değişen dosyalar loglanıyor
+      - name: Commit ve Push
+        id: commit
         run: |
-          cd "$GITHUB_WORKSPACE/builds"
-          git config user.name "AcbNerde"
-          git config user.email "AcbNerde@users.noreply.github.com"
-          git add .
-          if git diff --cached --quiet -- plugins.json; then
-            echo "Manifest değişmedi, builds güncellenmedi."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          CHANGED_FILES=$(git diff --cached --name-only)
+          if [ -z "$CHANGED_FILES" ]; then
+            echo "Değişiklik yok"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git commit --amend -m "Derleme $GITHUB_SHA"
-          git push --force origin builds
+
+          echo "Değişen dosyalar:"
+          echo "$CHANGED_FILES"
+
+          git commit -m "🤖 Domain Update" -m "Automatic domain update"
+
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:"${GITHUB_REF_NAME}"; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Push başarısız, rebase edilip tekrar deneniyor ($i)..."
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            sleep $((i * 2))
+          done
+
+          echo "Push, tekrar denemelere rağmen başarısız oldu"
+          exit 1
+
+      # 🔧 PAT_TOKEN yoksa workflow DURMAZ; sadece uyarı verir
+      - name: Token Kontrolü
+        if: steps.commit.outputs.changed == 'true'
+        id: tokencheck
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          if [ -z "${PAT_TOKEN}" ]; then
+            echo "::warning::PAT_TOKEN tanımlı değil. GITHUB_TOKEN ile devam edilecek."
+            echo "has_token=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_token=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # 🔧 PAT_TOKEN varsa onu, yoksa GITHUB_TOKEN'ı kullan (fallback)
+      # 🔧 GITHUB_TOKEN da workflow_dispatch tetikleyebilir (actions:write izniyle)
+      - name: build.yml Tetikle
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          echo "build.yml tetikleniyor (ref: ${{ github.ref_name }})..."
+          gh workflow run build.yml \
+            --repo "${{ github.repository }}" \
+            --ref "${{ github.ref_name }}"
+          echo "Tetikleme başarılı."
+          sleep 3
+          gh run list --repo "${{ github.repository }}" --workflow=build.yml --limit=3
