@@ -63,8 +63,8 @@ jobs:
       - name: builds dalını yayınla
         run: |
           cd "$GITHUB_WORKSPACE/builds"
-          git config user.name "F0Rextasy"
-          git config user.email "99847357+F0Rextasy@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           # kısayol: manifest değişmediyse push yok; zorlamak için modül sürümünü artır
           if git diff --cached --quiet -- plugins.json; then
