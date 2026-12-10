@@ -1,0 +1,1933 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=aniarsiv.com&sz=%size%",
+        "fileHash": "sha256-2baa4e01a1384402f33e8e006cb94ca187a09502355099bd56c3a1f6778c37cd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 25866,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "AniArsiv",
+        "description": "AniArsiv \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AniArsiv.cs3",
+        "name": "AniArsiv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.tv&sz=%size%",
+        "fileHash": "sha256-9bd346ead1689e57fc7e9ed44e73c3195d651b40cc147f828df81f077cfe860f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 24645,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 3,
+        "internalName": "AnimeciX",
+        "description": "AnimeciX \u2014 T\u00fcrk\u00e7e altyaz\u0131l\u0131 anime ar\u015fivi (animecix.tv)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AnimeciX.cs3",
+        "name": "AnimeciX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animeler.live&sz=%size%",
+        "fileHash": "sha256-1cd0ea1ba61c6f5b503485893d219f684e6f31d0b63765e1597cbac854f0cdbc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 24377,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 5,
+        "internalName": "Animeler",
+        "description": "Animeler \u2014 T\u00fcrk\u00e7e altyaz\u0131l\u0131 anime ar\u015fivi (animeler.live)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Animeler.cs3",
+        "name": "Animeler"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anizium.co&sz=%size%",
+        "fileHash": "sha256-0d6dc68d6791c5990cf0f6d6de1076da10f08bcde7417f245ad53ea611ff333e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 26427,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Anime",
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "Anizium",
+        "description": "Anizium \u2014 4K T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 anime (anizium.co)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Anizium.cs3",
+        "name": "Anizium"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkanime.info&sz=%size%",
+        "fileHash": "sha256-894a83a74d0521869ef4c077b0b7faeb21a25c1cf67ab1949c4c91440557ea90",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30569,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 9,
+        "internalName": "Anizm",
+        "description": "Anizm \u2014 T\u00fcrk\u00e7e altyaz\u0131l\u0131 anime izle (turkanime.info)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Anizm.cs3",
+        "name": "Anizm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
+        "fileHash": "sha256-90999cfc8f8cba9c6e2230f0973022cfd3d69ea8fc326807260bf718e95dd97b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 34314,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Anime",
+            "Movie"
+        ],
+        "version": 9,
+        "internalName": "AsyaAnimeleri",
+        "description": "AsyaAnimeleri \u2014 T\u00fcrk\u00e7e altyaz\u0131l\u0131 anime ve donghua ar\u015fivi (asyaanimeleri.top)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AsyaAnimeleri.cs3",
+        "name": "AsyaAnimeleri"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyabox.co&sz=%size%",
+        "fileHash": "sha256-8d36e535c060d78af97537aa2c0a0a9d72d06bb8e01949c3b1ffac15dd26a84a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 33063,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "AsyaBox",
+        "description": "AsyaBox \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AsyaBox.cs3",
+        "name": "AsyaBox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyadizi.com&sz=%size%",
+        "fileHash": "sha256-b367652c42802f42ec55c5e286a20f2280a12f2679d35c7b304b48939aaa5df1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 33007,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "AsyaDizi",
+        "description": "AsyaDizi \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AsyaDizi.cs3",
+        "name": "AsyaDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyadizileriizle.com&sz=%size%",
+        "fileHash": "sha256-bbada4e9d7868b6ce9d1119d6ec18f5f1706a241328ebcd4b1a3a775c97af4dd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 32417,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Asyadizileriizle",
+        "description": "Asyadizileriizle \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Asyadizileriizle.cs3",
+        "name": "Asyadizileriizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyalog.co&sz=%size%",
+        "fileHash": "sha256-cd203b1ce6de10399dfb26af744ea01667478354fe8f9c8917d8fb48684967b6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 27496,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "AsyaLog",
+        "description": "AsyaLog \u2014 Asya dizileri ve filmleri (asyalog.co)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AsyaLog.cs3",
+        "name": "AsyaLog"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaluna.com&sz=%size%",
+        "fileHash": "sha256-9d4867c215b4d6fd75360880c7ae2e683dba004bc354a885c00ce52d2fb1f7b7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 32985,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "AsyaLuna",
+        "description": "AsyaLuna \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AsyaLuna.cs3",
+        "name": "AsyaLuna"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=%size%",
+        "fileHash": "sha256-3bb406756b7e3a8519355b77b546fec8e67a5c86889a98600c05f6ed0b0c939a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 22831,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "AsyaWatch",
+        "description": "AsyaWatch \u2014 Kore ve Asya web dramalar\u0131, T\u00fcrk\u00e7e altyaz\u0131l\u0131 (asyawatch.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/AsyaWatch.cs3",
+        "name": "AsyaWatch"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=%size%",
+        "fileHash": "sha256-619c0b537595da379bb742afaf9e0f121a35a3202b2b0d36ce651857ee088a59",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 34325,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "BelgeselX",
+        "description": "BelgeselX \u2014 T\u00fcrk\u00e7e belgesel ar\u015fivi (belgeselx.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/BelgeselX.cs3",
+        "name": "BelgeselX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=birasyadizi.cx&sz=%size%",
+        "fileHash": "sha256-9359e394bfb1462f365454639b3dcae94a838cc11ced4afbf52bcdc6c3e64d66",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 34434,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "BirAsyaDizi",
+        "description": "BirAsyaDizi \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/BirAsyaDizi.cs3",
+        "name": "BirAsyaDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=canlidizi.sbs&sz=%size%",
+        "fileHash": "sha256-93bdb1e080b7fbd522ab518abc8325c718912d9f7f1e99ec21c082f403e6f3e0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30300,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "CanliDizi",
+        "description": "CanliDizi \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/CanliDizi.cs3",
+        "name": "CanliDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
+        "fileHash": "sha256-e37fbcda81afa866b1e9aa375e04746e1bd1be14340c3b5f28d03ea0cb21882a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 15967,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 3,
+        "internalName": "CanliTV",
+        "description": "CanliTV \u2014 iptv-org T\u00fcrkiye canl\u0131 TV listesi (ulusal, haber, spor, \u00e7ocuk, m\u00fczik)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/CanliTV.cs3",
+        "name": "CanliTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain={base}&sz=%size%",
+        "fileHash": "sha256-bd796121bbd9bc30350a06c8505e4a95e70206667df8c1c897115ed905e628ff",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 14208,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 4,
+        "internalName": "CanliYayinKanallari",
+        "description": "CanliYayinKanallari \u2014 T\u00fcrk\u00e7e canl\u0131 TV (se\u00e7ilmi\u015f HLS)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/CanliYayinKanallari.cs3",
+        "name": "CanliYayinKanallari"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=%size%",
+        "fileHash": "sha256-cc3342b6bd54238184e446016e4d03359865e5ba376346e3f2acd21d1f270c3a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 39111,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 9,
+        "internalName": "Cizgimax",
+        "description": "\u00c7izgiMax \u2014 \u00e7izgi film, anime ve dizi izle (cizgimax.online)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Cizgimax.cs3",
+        "name": "Cizgimax"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgi.site&sz=%size%",
+        "fileHash": "sha256-96bc17375697165ed65689e3f6e108f52e865cc58f853ecd8f13effea6368ce2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 24704,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "CizgiSite",
+        "description": "CizgiSite \u2014 T\u00fcrk\u00e7e \u00e7izgi film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/CizgiSite.cs3",
+        "name": "CizgiSite"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=%size%",
+        "fileHash": "sha256-db5aa531f19ae479796592641c934f3754918434051d1818e4b84cc1595a2b33",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 28582,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "Ddizi",
+        "description": "DDizi \u2014 T\u00fcrk\u00e7e dizi izle (ddizi.im \u2192 ddizi.tel)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Ddizi.cs3",
+        "name": "Ddizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimag.com&sz=%size%",
+        "fileHash": "sha256-d5bbefc7d388eb60993121c53cde20b69e62597fc5ef25a02b2f48a58b95ef40",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29342,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "DDizimag",
+        "description": "DDizimag \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DDizimag.cs3",
+        "name": "DDizimag"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=deokwave.com&sz=%size%",
+        "fileHash": "sha256-d4686240fe87365f27859892903a3ad0c3ec1daf8cbf04a761ae1533954151da",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 36316,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Deokwave",
+        "description": "Deokwave \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Deokwave.cs3",
+        "name": "Deokwave"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziabi.net&sz=%size%",
+        "fileHash": "sha256-f9f6cafe69c5046862150d225fad8929c2f0985d849d887b77604213bc99128c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30294,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "DiziAbi",
+        "description": "DiziAbi \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziAbi.cs3",
+        "name": "DiziAbi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziasia.com&sz=%size%",
+        "fileHash": "sha256-2965d62e6914b19313833ca217c15f04126f35aadac3989603c9282db6f8ce6f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30692,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 6,
+        "internalName": "Diziasia",
+        "description": "DiziAsia \u2014 Asya dizileri ve filmleri (diziasia.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Diziasia.cs3",
+        "name": "Diziasia"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibaba.net&sz=%size%",
+        "fileHash": "sha256-4575c0e233e1ff478fd6c70162001b69292ef9e5de5f4573c09e58b00280a4c3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 19666,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 3,
+        "internalName": "Dizibaba",
+        "description": "Dizibaba \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizibaba.cs3",
+        "name": "Dizibaba"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=%size%",
+        "fileHash": "sha256-fa8b7696ea8acbdbb85d294456964a2acf5d75ad47962f7a800d6078e1eb6c8d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 33795,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "DiziBal",
+        "description": "DiziBal \u2014 altyaz\u0131l\u0131 yabanc\u0131 dizi ve film ar\u015fivi (dizibal.org)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziBal.cs3",
+        "name": "DiziBal"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibol.org&sz=%size%",
+        "fileHash": "sha256-d8c1a993b2179c3f6384cf463aae5207dde15b999586722c911c6b59dd56f3a0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 33521,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "DiziBol",
+        "description": "DiziBol \u2014 altyaz\u0131l\u0131 yabanc\u0131 dizi ve film ar\u015fivi (dizibol.org)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziBol.cs3",
+        "name": "DiziBol"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=%size%",
+        "fileHash": "sha256-39171fe74790570aaca2cad07af2b1ec4e14ce0c1d697b077e7526e64853a353",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29742,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 10,
+        "internalName": "Dizibox",
+        "description": "DiziBox \u2014 yabanc\u0131 dizi izle (dizibox.live mirror'lar\u0131)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizibox.cs3",
+        "name": "Dizibox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=%size%",
+        "fileHash": "sha256-734edb418f4e782982a9c145e44a9ad6d1300d751c1fd85e2e6126dfeb12c7f3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 31042,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 8,
+        "internalName": "DiziboxIzle",
+        "description": "DiziboxIzle \u2014 g\u00fcncel yabanc\u0131 dizi (diziboxizle.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziboxIzle.cs3",
+        "name": "DiziboxIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxtv.com&sz=%size%",
+        "fileHash": "sha256-1d4140b201c4b278f1b8f40b1eac6b94a9f9a6c358fabfbfbdfa322c5dae1a1b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 35110,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "DiziBoxTv",
+        "description": "DiziBoxTv \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziBoxTv.cs3",
+        "name": "DiziBoxTv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizican.cc&sz=%size%",
+        "fileHash": "sha256-2587131d2ad59e18caedd359d07c7a3da24b9371bd0399c0e7de64b4f0c6748b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29847,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "DiziCaN",
+        "description": "DiziCaN \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziCaN.cs3",
+        "name": "DiziCaN"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizifilmizle.to&sz=%size%",
+        "fileHash": "sha256-c211c695c2c9cb55e23452f24c5c32f11b2f6fd06bfb51411ff76c157f2c7887",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 32214,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "DiziFilmIzle",
+        "description": "DiziFilmIzle \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziFilmIzle.cs3",
+        "name": "DiziFilmIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizifon.cc&sz=%size%",
+        "fileHash": "sha256-d9f4e4bff42e8701abaf9fbbedc1269dadb5d184dafd6406bc3c6a9b22676be2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 33246,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "Dizifon",
+        "description": "Dizifon \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizifon.cs3",
+        "name": "Dizifon"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizigecesi.com&sz=%size%",
+        "fileHash": "sha256-41d8903ad528cf574e2c148dc180365331f656d17dc397395b0e8ba56e2de440",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 34657,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "Dizigecesi",
+        "description": "Dizigecesi \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizigecesi.cs3",
+        "name": "Dizigecesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom.news&sz=%size%",
+        "fileHash": "sha256-6a0df8a6822d75a438b16c2b469696cf5acadf85ad6368cd90b54d77589f7d87",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30342,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Dizigom",
+        "description": "Dizigom \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizigom.cs3",
+        "name": "Dizigom"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=%size%",
+        "fileHash": "sha256-06fe2faa178a7ba671bf255a4fd3cddff6bfe7a3966d441b2588701feaaba8f8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29637,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "Dizikorea3",
+        "description": "Dizikorea3 \u2014 Kore/Asya dizileri ve filmleri (dizikorea3.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizikorea3.cs3",
+        "name": "Dizikorea3"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizilab.cc&sz=%size%",
+        "fileHash": "sha256-25b72d4b8d7ba27886725780b1cb806edff0bc2b793d6257b81920399e4c7776",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 20199,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "Dizilab",
+        "description": "Dizilab \u2014 T\u00fcrk\u00e7e altyaz\u0131l\u0131/dublajl\u0131 yabanc\u0131 diziler",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizilab.cs3",
+        "name": "Dizilab"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizi83.life&sz=%size%",
+        "fileHash": "sha256-786e8f21cfe6582bcba042e885c9b7d4036b0d7c7ead53fddc20db99431253dd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 31244,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "DiziLife",
+        "description": "DiziLife \u2014 dizi83.life dizi ve film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziLife.cs3",
+        "name": "DiziLife"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.nl&sz=%size%",
+        "fileHash": "sha256-c64e8a80abe3e17346c8b036d427ffddb8f9ace0b2703f57d6fc6cf27ffe3f5f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 32317,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 10,
+        "internalName": "Dizilla",
+        "description": "Dizilla \u2014 yabanc\u0131 dizi izle (dizilla.nl mirror'\u0131)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizilla.cs3",
+        "name": "Dizilla"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.net&sz=%size%",
+        "fileHash": "sha256-4188d164a204545a66c4c98ebaf3adf24de2b311665410e4178611c5a6fc5433",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 27057,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 8,
+        "internalName": "DiziMom",
+        "description": "DiziMom \u2014 yabanc\u0131 dizi izle, T\u00fcrk\u00e7e dublaj & altyaz\u0131 (ddizimom.net)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziMom.cs3",
+        "name": "DiziMom"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1593.com&sz=%size%",
+        "fileHash": "sha256-ae735ae8116945fd0b470bdbd4ca5cabbc3f49c06e3b5e155f93ab726ed96e92",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 37807,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "DiziPal",
+        "description": "DiziPal \u2014 T\u00fcrk\u00e7e dizi & film ar\u015fivi, platform b\u00f6l\u00fcmleri (dizipal1593.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziPal.cs3",
+        "name": "DiziPal"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipod.com&sz=%size%",
+        "fileHash": "sha256-1502debeb7d40b840ce34ec8bf59bdfda784ba2a190462d6a791521bd932cfc8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 32102,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "DiziPod",
+        "description": "DiziPod \u2014 T\u00fcrk\u00e7e altyaz\u0131l\u0131 yabanc\u0131 dizi & film ar\u015fivi (dizipod.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziPod.cs3",
+        "name": "DiziPod"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizirella.one&sz=%size%",
+        "fileHash": "sha256-3ff27a4c9f2f49e297476c8e2a83a342fcb7496b4f31169ef2bc719bfcc8029a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30251,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Dizirella",
+        "description": "Dizirella \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Dizirella.cs3",
+        "name": "Dizirella"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=%size%",
+        "fileHash": "sha256-3434abf55bde3ea0e2d994f0fc08b259f09d0d30c6f5c2237131cba0ae26799f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 24230,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 8,
+        "internalName": "DiziYou",
+        "description": "DiziYou \u2014 T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 yabanc\u0131 dizi (diziyou.one)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DiziYou.cs3",
+        "name": "DiziYou"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dmax.com.tr&sz=%size%",
+        "fileHash": "sha256-a37601aa0904207c191987229049d21130a9c93f2789a724803fd8ee09867e7e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 21082,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "DMAX",
+        "description": "DMAX \u2014 belgesel ve program b\u00f6l\u00fcmleri",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DMAX.cs3",
+        "name": "DMAX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dramadizilerim.com&sz=%size%",
+        "fileHash": "sha256-316742745f29bce32132b8bf03103f50996de726ec0c20eea342cdf7af52e93f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 24889,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 6,
+        "internalName": "DramaDizilerim",
+        "description": "DramaDizilerim \u2014 dikey mini dizi & k\u0131sa dizi ar\u015fivi, T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 (dramadizilerim.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/DramaDizilerim.cs3",
+        "name": "DramaDizilerim"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmekseni.vip&sz=%size%",
+        "fileHash": "sha256-0a71e7955208579cec758c463ba7ccbb2e24432cc7739fd5c149c4c7ee533715",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 28596,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "FilmEkseni",
+        "description": "FilmEkseni \u2014 T\u00fcrk\u00e7e dublaj film ar\u015fivi (filmekseni.vip)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/FilmEkseni.cs3",
+        "name": "FilmEkseni"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmizyon.net&sz=%size%",
+        "fileHash": "sha256-55f0946c47823d45ff1c29c355f31cb0cfe8b46dbd69f29e0e8f72fc942d3ad6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29747,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "Filmizyon",
+        "description": "Filmizyon \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Filmizyon.cs3",
+        "name": "Filmizyon"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.news&sz=%size%",
+        "fileHash": "sha256-5a30e332148659dafc8f58bd2e7eac8248e0f3eb07a069b5a87b56501efa969e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 23900,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 6,
+        "internalName": "FilmModu",
+        "description": "Filmmodu \u2014 T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 film ar\u015fivi (filmmodu.news)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/FilmModu.cs3",
+        "name": "FilmModu"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlebox.vip&sz=%size%",
+        "fileHash": "sha256-91cfe6da345663eeb7494faebfaf5ad3b90660d08a99537bcb637285399b8072",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 26094,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "FullHDFilm",
+        "description": "FullHDFilm \u2014 fullhdfilmizlebox.vip (T\u00fcrk\u00e7e dublaj & altyaz\u0131)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/FullHDFilm.cs3",
+        "name": "FullHDFilm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
+        "fileHash": "sha256-d6258c45dc697475a699ffc3c032658980921cd353a0f21ba67f1ea9ec0b67b8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 26568,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "FullHDFilmizlesene",
+        "description": "FullHDFilmizlesene \u2014 fullhdfilmizlesene.now (T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/FullHDFilmizlesene.cs3",
+        "name": "FullHDFilmizlesene"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=%size%",
+        "fileHash": "sha256-a32bfc1778961c5ff0c84b6dc66032d7912f5269c2543b182e5c54bf91b44155",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 27411,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "HDFilmCehennemi",
+        "description": "HDFilmCehennemi \u2014 hd film izle (hdfilmcehennemi.nl)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/HDFilmCehennemi.cs3",
+        "name": "HDFilmCehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi2.biz&sz=%size%",
+        "fileHash": "sha256-b87d99b3cbd7eb552732368ba2bb4c28a18eea9ad8700d63b0ee2632371d603e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 39535,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "HDFilmCehennemi2",
+        "description": "HDFilmCehennemi2 \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/HDFilmCehennemi2.cs3",
+        "name": "HDFilmCehennemi2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdelisi.one&sz=%size%",
+        "fileHash": "sha256-87d29b5a5c7729e316ddbd08ad00d8b26538276ec84e6e17d912ed488e7f2ce2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 41154,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "HDFilmDelisi",
+        "description": "HDFilmDelisi \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/HDFilmDelisi.cs3",
+        "name": "HDFilmDelisi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdiziizle.com&sz=%size%",
+        "fileHash": "sha256-a7821f10371871be3b23c8384da001775f6cb0c15e1f8ff1d827040d582c9ef4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 43444,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "HDFilmDiziIzle",
+        "description": "HDFilmDiziIzle \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/HDFilmDiziIzle.cs3",
+        "name": "HDFilmDiziIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=%size%",
+        "fileHash": "sha256-403f02609e4d556a011e76b5551e6e7b5567a7f685cfc55517490c0c4454738d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 38025,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 6,
+        "internalName": "HDFilmizle",
+        "description": "HDFilmizle \u2014 Full HD film ve yabanc\u0131 dizi ar\u015fivi (hdfilmizle.ink)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/HDFilmizle.cs3",
+        "name": "HDFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.best&sz=%size%",
+        "fileHash": "sha256-0149ce841f17b99fe3e43faa3a5719f0f3e382bea419cdc06e065bbb18347d82",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 36179,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "HDFilmizleBest",
+        "description": "HDFilmizleBest \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/HDFilmizleBest.cs3",
+        "name": "HDFilmizleBest"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-af3d192bd17c57b76de252130ffed62e7c7bf5341fa77dac0b9431853983da10",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62032,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Inat4k03Exo",
+        "description": "Inat Baks \u2014 4K Film 03 | Exo (si\u0307nema & fi\u0307lmler, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Inat4k03Exo.cs3",
+        "name": "Inat4k03Exo"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-8771d3aa9c0f08f4328d96b9888a593c46447cb88fb8f71ceef110770551e972",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62027,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Inat4k03Web",
+        "description": "Inat Baks \u2014 4K Film 03 | Web (si\u0307nema & fi\u0307lmler, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Inat4k03Web.cs3",
+        "name": "Inat4k03Web"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-8bb0b4859225a6072fd330b06f86bc566cfabbc6387b6267df13182e7a5a8611",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62029,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Inat4k06Exo",
+        "description": "Inat Baks \u2014 4K Film 06 | Exo (si\u0307nema & fi\u0307lmler, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Inat4k06Exo.cs3",
+        "name": "Inat4k06Exo"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-6322cd16b082ce739319310d17ed83b5d3be5dd597abf77acc8393baa0bb5398",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62036,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatAmazonPrime",
+        "description": "Inat Baks \u2014 Amazon Prime (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatAmazonPrime.cs3",
+        "name": "InatAmazonPrime"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-97627dae0a443e90c3abacd70deb7c3337ec96f355bdb14d2f026a6fbbe6d9f4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62019,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatDisney",
+        "description": "Inat Baks \u2014 Disney+ (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatDisney.cs3",
+        "name": "InatDisney"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-cf85f65947115b68952bc1533f4b9e449357ae114fde43bc4195a6423f2b04de",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 61991,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatExxen",
+        "description": "Inat Baks \u2014 EXXEN (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatExxen.cs3",
+        "name": "InatExxen"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-998af7a8d1fd949caad0b6f5530dad127c3022a858a52788af6924e1a54b3492",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 61997,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatGain",
+        "description": "Inat Baks \u2014 Gain (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatGain.cs3",
+        "name": "InatGain"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-c672a795e4f4702e7195f36e5a745f37cba7e65160908171583363b68a0f1e1d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62011,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatHboMax",
+        "description": "Inat Baks \u2014 HBO Max - (BLUTV) (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatHboMax.cs3",
+        "name": "InatHboMax"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-fce0a18338fdb50d5402fb9cd456accb95caa88a10056f4ab2b761457a41e148",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 62007,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatNetflix",
+        "description": "Inat Baks \u2014 Netflix (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatNetflix.cs3",
+        "name": "InatNetflix"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-8c164e95859a9571d84db1474e75a53cf08b196c0242b63836d2a439215d7429",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 61918,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "InatTabii",
+        "description": "Inat Baks \u2014 Tabii (yayin platformlari, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatTabii.cs3",
+        "name": "InatTabii"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxen.help&sz=%size%",
+        "fileHash": "sha256-5119125c48dcf660082091f626be0660398c6dae5a9d8cab62e458d1fad82c42",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 61958,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Live",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "InatYerliFilmler",
+        "description": "Inat Baks \u2014 Yerli Filmler (si\u0307nema & fi\u0307lmler, imzal\u0131 Inat API)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/InatYerliFilmler.cs3",
+        "name": "InatYerliFilmler"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=%size%",
+        "fileHash": "sha256-cfadbb021f0921c64d65d0b892b22dc8d490b3a87fa2692019cc934e76fd461e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 39799,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 6,
+        "internalName": "JetFilmizle",
+        "description": "JetFilmizle \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film izle (jetfilmizle.app)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/JetFilmizle.cs3",
+        "name": "JetFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=%size%",
+        "fileHash": "sha256-cfc9ca2f1e36ae38566ead36db54e4aee485bb29b2cce31ba25b50ed91ddf554",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 21468,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "KanalD",
+        "description": "Kanal D \u2014 dizi ve program b\u00f6l\u00fcmleri",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/KanalD.cs3",
+        "name": "KanalD"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=koreanturk.tv&sz=%size%",
+        "fileHash": "sha256-0c8e6f7771d8f3758d7b3153e7d63b974b302d24f441f40227bd3cf712ce8129",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 22801,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 5,
+        "internalName": "KoreanTurk",
+        "description": "KoreanTurk \u2014 Kore dizileri T\u00fcrk\u00e7e altyaz\u0131l\u0131 (koreanturk.tv)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/KoreanTurk.cs3",
+        "name": "KoreanTurk"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=%size%",
+        "fileHash": "sha256-e2003908b469fbd8094bd141788e8f969c3c635e36c9811b6c37a04d150ef6c6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 25619,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "Kultfilmler",
+        "description": "K\u00fclt Filmler \u2014 kultfilmler.net",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Kultfilmler.cs3",
+        "name": "Kultfilmler"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=lovefilmizle.net&sz=%size%",
+        "fileHash": "sha256-feb22b38fdb150bb07569deab3b6c30464b94aebad9d80eb5974fb41bec8c009",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29116,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "LoveFilm",
+        "description": "LoveFilm \u2014 T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 film ar\u015fivi (lovefilmizle.net)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/LoveFilm.cs3",
+        "name": "LoveFilm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=minikago.com.tr&sz=%size%",
+        "fileHash": "sha256-c2e7977586f3e4262861e824dad68394fe20d2ce448590bd3e018641a2755129",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 19754,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "MinikaGO",
+        "description": "MinikaGO \u2014 \u00e7ocuk dizileri ve b\u00f6l\u00fcmleri (MP4)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/MinikaGO.cs3",
+        "name": "MinikaGO"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=netfilmizle.com&sz=%size%",
+        "fileHash": "sha256-7f66650e17d5f74af396226eb80eab68383ea3c82ac75955a810f8ea53e9ecc0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 23998,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 3,
+        "internalName": "NetFilmizle",
+        "description": "NetFilmizle \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/NetFilmizle.cs3",
+        "name": "NetFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=onepacetr.net&sz=%size%",
+        "fileHash": "sha256-c8758c5de22e40e9e4fe8a62bfeb590d3b19a1a59b8f8db0fa34ad7c75b065d7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 22771,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 6,
+        "internalName": "Onepacetr",
+        "description": "One Pace TR \u2014 One Piece fan edit, T\u00fcrk\u00e7e altyaz\u0131l\u0131 (onepacetr.net)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Onepacetr.cs3",
+        "name": "Onepacetr"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
+        "fileHash": "sha256-6c0fe1b32deaf4b58d79e1a45c1ff8777b1f75079609e8ea4f274e0a86601f30",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 35315,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "SelcukFlix",
+        "description": "Selcukflix \u2014 T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 film ve dizi ar\u015fivi (selcukflix.app)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/SelcukFlix.cs3",
+        "name": "SelcukFlix"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=%size%",
+        "fileHash": "sha256-2603a99bfbfe2c6d1fcef2e537ae798c406183b7dcac8b745c3441424b2c1363",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 32282,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 6,
+        "internalName": "SetFilmIzle",
+        "description": "SetFilmIzle \u2014 T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 film ve dizi ar\u015fivi (setfilmizle.ltd)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/SetFilmIzle.cs3",
+        "name": "SetFilmIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=%size%",
+        "fileHash": "sha256-16f468c490df69d0af2f905d8a89568e8042e26ab21c27b64f7b14fab5d956c9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 42959,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 7,
+        "internalName": "Sezonlukdizi",
+        "description": "SezonlukDizi \u2014 yabanc\u0131 dizi izle (sezonlukdizi.cc)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Sezonlukdizi.cs3",
+        "name": "Sezonlukdizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=showtv.com.tr&sz=%size%",
+        "fileHash": "sha256-da10b06f8f0083c593f7e6e1d885d6493a9e6bf113baaba59d2f902c892f9c23",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 20783,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "ShowTV",
+        "description": "Show TV \u2014 dizi ve program b\u00f6l\u00fcmleri",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/ShowTV.cs3",
+        "name": "ShowTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=%size%",
+        "fileHash": "sha256-9bf907719abda768387e61995cb71188f86a3a68713b21b40d32c2781fcc21b1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 25817,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "SinemaCX",
+        "description": "SinemaCX \u2014 T\u00fcrk\u00e7e dublaj & altyaz\u0131l\u0131 film ar\u015fivi (sinemacc.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/SinemaCX.cs3",
+        "name": "SinemaCX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sinemakolik.com&sz=%size%",
+        "fileHash": "sha256-bf981ca66af29e61d5184cb27309865ff6791b19020597ba72f77ca88f16ff54",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 23631,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "Sinemakolik",
+        "description": "Sinemakolik \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Sinemakolik.cs3",
+        "name": "Sinemakolik"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sinezy.si&sz=%size%",
+        "fileHash": "sha256-7afaf4adf9a4dcae14e70abb335b442879e515ebc8d54e239b1d3a34b0ef851d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 21571,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 3,
+        "internalName": "Sinezy",
+        "description": "Sinezy \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Sinezy.cs3",
+        "name": "Sinezy"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sonanime.com&sz=%size%",
+        "fileHash": "sha256-eeaea617aaaa9617e83b29b0c5318a9c136ed2b646a79a6e34721494edccbae0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 35010,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "SonAnime",
+        "description": "SonAnime \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/SonAnime.cs3",
+        "name": "SonAnime"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=startv.com.tr&sz=%size%",
+        "fileHash": "sha256-cd2f38eeb340a65318a59c9da080c8c233aa0a9a572022158241242471e5d2da",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 23239,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "StarTV",
+        "description": "StarTV \u2014 Yal\u0131 \u00c7apk\u0131n\u0131 ve di\u011fer dizilerin b\u00f6l\u00fcmleri",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/StarTV.cs3",
+        "name": "StarTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tlctv.com.tr&sz=%size%",
+        "fileHash": "sha256-d43612f39766003d0a230ec071a5dfbc30f7f9bd422f1efc7f68955570aebec3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29148,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Live"
+        ],
+        "version": 6,
+        "internalName": "TLCtr",
+        "description": "TLCtr \u2014 TLC T\u00fcrkiye: ger\u00e7ek hikayeler, belgesel ve dizi b\u00f6l\u00fcmleri + canl\u0131 yay\u0131n (tlctv.com.tr)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/TLCtr.cs3",
+        "name": "TLCtr"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkcedizi.com&sz=%size%",
+        "fileHash": "sha256-00987ed8d6918b09f2b7419c74a54808d3e11f8904a20fe84382a3fb04d8e33b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 40367,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "TurkceDizi",
+        "description": "TurkceDizi \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/TurkceDizi.cs3",
+        "name": "TurkceDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tv8.com.tr&sz=%size%",
+        "fileHash": "sha256-23ae5284e3eb5babfacaf35dab7efffc2e1afb19efdaa8d525885bfd001b1bff",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 19118,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "TV8",
+        "description": "TV8 \u2014 program ve dizi b\u00f6l\u00fcmleri",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/TV8.cs3",
+        "name": "TV8"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ufilmizle.com&sz=%size%",
+        "fileHash": "sha256-6e0edb451ec6bedb77fd5a70b9db5133a35e54ccb949a5a64b4cd35591e2b869",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 24294,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "UltraFilmizle",
+        "description": "UltraFilmizle \u2014 T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 film ar\u015fivi",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/UltraFilmizle.cs3",
+        "name": "UltraFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=webdramaturkey2.com&sz=%size%",
+        "fileHash": "sha256-cbb4830f63aed855db23b64d2f703542cebf0eb4de90db65c647d37c756523e1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 33890,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "version": 5,
+        "internalName": "WebdramaTurkey2",
+        "description": "WebdramaTurkey2 \u2014 Kore, \u00c7in ve Japon dizileri, TR altyaz\u0131l\u0131 (webdramaturkey2.com)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/WebdramaTurkey2.cs3",
+        "name": "WebdramaTurkey2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=weboo.com.tr&sz=%size%",
+        "fileHash": "sha256-66cb780a0894a893c811e68ed9c4a9d8cdce9bc456a53fc6ca97aa637863b6d5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 29890,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Weboo",
+        "description": "Weboo \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Weboo.cs3",
+        "name": "Weboo"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.live&sz=%size%",
+        "fileHash": "sha256-03f2e63fae8bb3bb960389196ee9e2ec723b001cf41e80f4767c790e9fb37a76",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 35290,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "Yabancidizi",
+        "description": "Yabanc\u0131dizi \u2014 yabancidizi.live (dizi, film, anime)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/Yabancidizi.cs3",
+        "name": "Yabancidizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=%size%",
+        "fileHash": "sha256-03ce000d832f62d0c319f22a9fb002bb7747156f756322fea3ae37f9688e4ead",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AcbNerde/ciks",
+        "fileSize": 30290,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "F0Rextasy"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "YesilCamTv",
+        "description": "YesilCamTv \u2014 T\u00fcrk\u00e7e i\u00e7erik (autopilot)",
+        "url": "https://raw.githubusercontent.com/AcbNerde/ciks/builds/YesilCamTv.cs3",
+        "name": "YesilCamTv"
+    }
+]
