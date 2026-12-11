@@ -1536,7 +1536,10 @@
   "id": "tt2235759",
   "poster": "https://images.metahub.space/poster/medium/tt2235759/img"
  },
- "series|kpop demon hunters": null,
+ "series|kpop demon hunters": {
+  "id": "tt50522700",
+  "poster": "https://images.metahub.space/poster/medium/tt50522700/img"
+ },
  "series|girls on the wire": null,
  "series|demon city": {
   "id": "tt15837312",
@@ -5434,5 +5437,72 @@
   "poster": "https://images.metahub.space/poster/medium/tt0260242/img"
  },
  "movie|e ek o lum ve ben": null,
- "movie|fato sokaklarin mele i": null
+ "movie|fato sokaklarin mele i": null,
+ "series|tensei oujo to tensai reijou no mahou kakumei": null,
+ "series|jk dark summoner to deki dei nai": null,
+ "series|tokyo revengers santen sensou hen": {
+  "id": "tt13196080",
+  "poster": "https://images.metahub.space/poster/medium/tt13196080/img"
+ },
+ "series|uchi no otouto domo ga sumimasen": null,
+ "series|tougen anki nikko kegon no taki hen": null,
+ "series|hotaru no yomeiri": {
+  "id": "tt48506682",
+  "poster": "https://images.metahub.space/poster/medium/tt48506682/img"
+ },
+ "series|kusuriya no hitorigoto 3rd season": null,
+ "series|demons crest": null,
+ "series|hikikomari kyuuketsuki no monmon": null,
+ "series|tetsuryou meet with tetsudou musume": {
+  "id": "tt43691398",
+  "poster": "https://images.metahub.space/poster/medium/tt43691398/img"
+ },
+ "series|love always": {
+  "id": "tt47743462",
+  "poster": "https://images.metahub.space/poster/medium/tt47743462/img"
+ },
+ "series|yunchu s vengeance": {
+  "id": "tt41427617",
+  "poster": "https://images.metahub.space/poster/medium/tt41427617/img"
+ },
+ "series|happy anding 2026 kore 10 b l m": null,
+ "series|happy anding 2026 kore 9 b l m": null,
+ "series|yunchu s vengeance 2026 in 5 6 b l m": null,
+ "series|yunchu s vengeance 2026 in 3 4 b l m": null,
+ "series|yunchu s vengeance 2026 in": {
+  "id": "tt41427617",
+  "poster": "https://images.metahub.space/poster/medium/tt41427617/img"
+ },
+ "series|love always 2026 hindistan": {
+  "id": "tt47743462",
+  "poster": "https://images.metahub.space/poster/medium/tt47743462/img"
+ },
+ "movie|in the grey": {
+  "id": "tt27681354",
+  "poster": "https://images.metahub.space/poster/medium/tt27681354/img"
+ },
+ "movie|saldiri nikam in hikayesi": null,
+ "movie|cadi gelin": null,
+ "movie|nayyi navelli": {
+  "id": "tt40855841",
+  "poster": "https://images.metahub.space/poster/medium/tt40855841/img"
+ },
+ "movie|6 saat uzakta": null,
+ "movie|nirvanna the band the show the movie": {
+  "id": "tt35522483",
+  "poster": "https://images.metahub.space/poster/medium/tt35522483/img"
+ },
+ "movie|takintili dost": null,
+ "movie|badh": {
+  "id": "tt11934846",
+  "poster": "https://images.metahub.space/poster/medium/tt11934846/img"
+ },
+ "movie|aylak soyguncular": null,
+ "movie|xtinction predator x": null,
+ "movie|isenhart die jagd nach dem seelenf nger": null,
+ "movie|prahaar the untold story of ujjwal nikam 2026": {
+  "id": "tt28773062",
+  "poster": "https://images.metahub.space/poster/medium/tt28773062/img"
+ },
+ "movie|ba kalarinin adina en nombre de otro": null
 }
