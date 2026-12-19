@@ -5518,7 +5518,10 @@
  },
  "movie|ba kalarinin adina en nombre de otro": null,
  "series|romelia senki maou wo taoshita nochi mo jinrui yabasou dakara guntai soshiki shita": null,
- "series|keroro gunsou": null,
+ "series|keroro gunsou": {
+  "id": "tt45373165",
+  "poster": "https://images.metahub.space/poster/medium/tt45373165/img"
+ },
  "series|rilakkuma": {
   "id": "tt41448834",
   "poster": "https://images.metahub.space/poster/medium/tt41448834/img"
@@ -6013,5 +6016,97 @@
  "movie|tatar ramazan": {
   "id": "tt0447484",
   "poster": "https://images.metahub.space/poster/medium/tt0447484/img"
- }
+ },
+ "series|xue zhong han dao x ng": null,
+ "series|adana ayazi": {
+  "id": "tt45862607",
+  "poster": "https://images.metahub.space/poster/medium/tt45862607/img"
+ },
+ "series|murderous encounter koi wa yami": null,
+ "series|family matters 2 sezon": {
+  "id": "tt0096579",
+  "poster": "https://images.metahub.space/poster/medium/tt0096579/img"
+ },
+ "series|true love in disguise 2026 in 5 6 b l m": null,
+ "series|murderous encounter koi wa yami 2025 japon 3 4 b l m": null,
+ "series|murderous encounter koi wa yami 2025 japon 1 2 b l m": null,
+ "series|family matters 2 sezon 2026 kore 2 b l m": null,
+ "series|murderous encounter koi wa yami 2025 japon": null,
+ "series|family matters 2 sezon 2026 kore": null,
+ "movie|akbaba kahramanlar efsanesi": null,
+ "movie|jurassic world yeniden do u": null,
+ "movie|killing castro": {
+  "id": "tt30057115",
+  "poster": "https://images.metahub.space/poster/medium/tt30057115/img"
+ },
+ "movie|crappy birthday to you": {
+  "id": "tt39379537",
+  "poster": "https://images.metahub.space/poster/medium/tt39379537/img"
+ },
+ "movie|arco": {
+  "id": "tt14883538",
+  "poster": "https://images.metahub.space/poster/medium/tt14883538/img"
+ },
+ "movie|anneniz anneniz anneniz": null,
+ "movie|udta teer": {
+  "id": "tt31806773",
+  "poster": "https://images.metahub.space/poster/medium/tt31806773/img"
+ },
+ "movie|paki": {
+  "id": "tt39773650",
+  "poster": "https://images.metahub.space/poster/medium/tt39773650/img"
+ },
+ "movie|deep dark": {
+  "id": "tt2914740",
+  "poster": "https://images.metahub.space/poster/medium/tt2914740/img"
+ },
+ "movie|berbat bir do um g n": null,
+ "movie|propeller one way night coach": {
+  "id": "tt41367695",
+  "poster": "https://images.metahub.space/poster/medium/tt41367695/img"
+ },
+ "movie|al ka chor nikal ke bhaga 2023": null,
+ "movie|unutulmu deney forgotten experiment": null,
+ "movie|kungfu international cut": null,
+ "movie|bir ba ka tatil fiyaskosu another disaster holiday 2026": null,
+ "movie|inan lilar os crentes 2026": null,
+ "movie|the mummy book of the dead 2027": {
+  "id": "tt22408968",
+  "poster": "https://images.metahub.space/poster/medium/tt22408968/img"
+ },
+ "movie|sessiz bir yer 3 a quiet place part iii 2027": null,
+ "movie|godzilla x kong supernova 2027": {
+  "id": "tt32561550",
+  "poster": "https://images.metahub.space/poster/medium/tt32561550/img"
+ },
+ "movie|minecraft 2 2027": null,
+ "movie|titanik 1997": null,
+ "movie|ebenezer bir noel arkisi ebenezer 2026": {
+  "id": "tt38773219",
+  "poster": "https://images.metahub.space/poster/medium/tt38773219/img"
+ },
+ "movie|man of tomorrow 2027": {
+  "id": "tt37833661",
+  "poster": "https://images.metahub.space/poster/medium/tt37833661/img"
+ },
+ "movie|star wars starfighter 2027": {
+  "id": "tt28069611",
+  "poster": "https://images.metahub.space/poster/medium/tt28069611/img"
+ },
+ "movie|y z klerin efendisi gollum un pe inde the lord of the rings the hunt for gollum 2027": null,
+ "movie|the great beyond 2027": {
+  "id": "tt33075482",
+  "poster": "https://images.metahub.space/poster/medium/tt33075482/img"
+ },
+ "movie|not defteri notebook 2004": null,
+ "movie|frozen iii karlar lkesi 3 2027": null,
+ "movie|dabbe 7 el nazar 2027": {
+  "id": "tt8068228",
+  "poster": "https://images.metahub.space/poster/medium/tt8068228/img"
+ },
+ "movie|the legend of zelda 2027": {
+  "id": "tt29873948",
+  "poster": "https://images.metahub.space/poster/medium/tt29873948/img"
+ },
+ "movie|r mcek adam r mcek evreninin tesinde 2027": null
 }
