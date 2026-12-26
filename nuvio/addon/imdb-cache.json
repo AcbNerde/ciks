@@ -6243,7 +6243,10 @@
   "poster": "https://images.metahub.space/poster/medium/tt8014982/img"
  },
  "series|grotesqqque": null,
- "series|the guangzhou age 2026 in": null,
+ "series|the guangzhou age 2026 in": {
+  "id": "tt53923208",
+  "poster": "https://images.metahub.space/poster/medium/tt53923208/img"
+ },
  "movie|derin kabus": null,
  "movie|the yellow tie": {
   "id": "tt5335774",
@@ -6277,5 +6280,59 @@
  "series|kara ki": {
   "id": "tt38786055",
   "poster": "https://images.metahub.space/poster/medium/tt38786055/img"
- }
+ },
+ "series|jk dark summoner to deki teinai": null,
+ "series|on your ground 2026 kore": {
+  "id": "tt44981510",
+  "poster": "https://images.metahub.space/poster/medium/tt44981510/img"
+ },
+ "movie|do um g n partisi": null,
+ "movie|d ler irketi": null,
+ "movie|ev ajani 2": null,
+ "movie|mission cross 2": {
+  "id": "tt38958590",
+  "poster": "https://images.metahub.space/poster/medium/tt38958590/img"
+ },
+ "movie|fifty shades freed": {
+  "id": "tt4477536",
+  "poster": "https://images.metahub.space/poster/medium/tt4477536/img"
+ },
+ "movie|fifty shades darker": {
+  "id": "tt4465564",
+  "poster": "https://images.metahub.space/poster/medium/tt4465564/img"
+ },
+ "movie|fifty shades of grey": {
+  "id": "tt2322441",
+  "poster": "https://images.metahub.space/poster/medium/tt2322441/img"
+ },
+ "movie|revenge": {
+  "id": "tt6738136",
+  "poster": "https://images.metahub.space/poster/medium/tt6738136/img"
+ },
+ "movie|ki i i i": null,
+ "movie|hayatimin arkisi": null,
+ "movie|yarim kalanlar": null,
+ "movie|clean hands": {
+  "id": "tt36271247",
+  "poster": "https://images.metahub.space/poster/medium/tt36271247/img"
+ },
+ "movie|bir mil ikinci b l m": null,
+ "movie|dava adami intikam": null,
+ "movie|coyote acme ye kar i": null,
+ "movie|cinayet kitabi": null,
+ "movie|di er anne": null,
+ "series|harry potter": {
+  "id": "tt13918446",
+  "poster": "https://images.metahub.space/poster/medium/tt13918446/img"
+ },
+ "series|harry potter ve felsefe ta i": null,
+ "movie|sonra g zler g r r 2026 netflix dizisi": null,
+ "movie|hayatimin arkisi power ballad 2026": null,
+ "movie|intikam plani zemsta 2026": null,
+ "movie|cliff booth un ba ina gelen di er talihsizlikler 2026": null,
+ "movie|largo winch le prix de l argent": null,
+ "movie|derin kabus deep water 2026": null,
+ "movie|amziah king in rakipleri the rivals of amziah king 2026": null,
+ "movie|ev ajani 2024": null,
+ "movie|harry potter ve felsefe ta i hbo max 25 aralik 2026 1 sezon": null
 }
