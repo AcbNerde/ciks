@@ -330,7 +330,10 @@
   "id": "tt13718450",
   "poster": "https://images.metahub.space/poster/medium/tt13718450/img"
  },
- "series|a good day to ascend": null,
+ "series|a good day to ascend": {
+  "id": "tt54233890",
+  "poster": "https://images.metahub.space/poster/medium/tt54233890/img"
+ },
  "series|a record of a mortal s journey to immortality": null,
  "series|a returner s magic should be special 2 sezon": {
   "id": "tt28313387",
@@ -3342,7 +3345,10 @@
   "id": "tt5200838",
   "poster": "https://images.metahub.space/poster/medium/tt5200838/img"
  },
- "movie|fightland": null,
+ "movie|fightland": {
+  "id": "tt3645864",
+  "poster": "https://images.metahub.space/poster/medium/tt3645864/img"
+ },
  "movie|the christmas classic": {
   "id": "tt27804299",
   "poster": "https://images.metahub.space/poster/medium/tt27804299/img"
@@ -6525,5 +6531,32 @@
  "series|ule senin hik yen": null,
  "movie|vlny dalgalar": null,
  "movie|zor baba 4 focker in law 2026": null,
- "movie|perfectly imperfect kusursuz bi imde kusurlu": null
+ "movie|perfectly imperfect kusursuz bi imde kusurlu": null,
+ "series|sudachi no maoujou": null,
+ "series|monogatari series off monster season wazamonogatari karen ogre": {
+  "id": "tt30971467",
+  "poster": "https://images.metahub.space/poster/medium/tt30971467/img"
+ },
+ "series|sentencing 2026 in": null,
+ "movie|sultana": {
+  "id": "tt41228546",
+  "poster": "https://images.metahub.space/poster/medium/tt41228546/img"
+ },
+ "movie|ata demirer gazinosu 2": null,
+ "movie|fke emberi 2": null,
+ "movie|fke emberi": null,
+ "movie|lilo scratch": null,
+ "movie|melt my heart this christmas": {
+  "id": "tt37333639",
+  "poster": "https://images.metahub.space/poster/medium/tt37333639/img"
+ },
+ "movie|saroyan lkesi": null,
+ "movie|sen ben d nyaya kar i": null,
+ "movie|phe sarmali": null,
+ "movie|l n g reyim": null,
+ "movie|psikopat katil": null,
+ "movie|sen ben ve toscana": null,
+ "movie|cerrahpa alilar 2027": null,
+ "movie|kazim yarim kalan 2026": null,
+ "movie|frankenstein yeniden do an kurgu 2026": null
 }
